@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T12:44:50.985199Z",
+  "generated_at_utc": "2026-12-17T21:55:54.250832Z",
   "items": [
     {
       "category": "pest",
@@ -35,19 +35,19 @@
     },
     {
       "category": "weather",
-      "title": "Weather today: Rain in Delhi, snow in Himachal, hail alert for Rajasthan and UP; IMD explains why and what",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdE9DU2ZjdDgwMkFtMlc3Z2Y2MEQ3ZG1aM1lKWUEyY0czTDA4V1ZubVM3LUg0SDdCeGJYSlY1a25IWGtKRFdFTHRVMWM5WGNCMDJBYXB2TkpwYms1MUZBZTF4ZUpWQkxuVTNxLWpWdTM2aGhSMEpPXzM0RG00dUtoVTlPSUp5TW1tdUdLbWlPYUV4V1J0MDZYd2tQM3F2SWU3MWdyNVhYUEZPamZ4bVlKa2pJT3JhYnpxZkE0SGs1MDhPR2V2NmlJRUlUbGZ1NkRoTldWaG5CWG9ZRE9vOFF4LXFrR3loVE83c0txZDB0alJEZWFGWkNkaVNNbkw4Z3RhaXNhNWgyaWNkLXczNWxLV1lkd3dUOGhOQ1dLT0JtSFFwX21EZFVPUWdFZ9IBsAJBVV95cUxNVHAzOXVyUnp3ZUZ2M3gzbkE0UmtTSncwdWd4YnVQbzI2Smw4QUVUQkxudjdjMUZVWUFrT3VuUFhnYS0yZUtvODR3QXFHR3JtR1Bia0JBZGhTNEVaN2Q4SE9NU2xSenhmVWpkZUt5Qi1nVFZsU1FkaU9NQmFKMWpCekV6WU9DWEROMFBueDc4MHdZMkpOQW9FVlZLVDBRaXdIRUYwUjlNblhyU0wwd3FSc3ViOGwzWVc4QzlRcTV4Rlpza01FNFZKbGwzZm5CV05mWjE3Z29od0N0WUtabE1KOEw0M1MxSjRFb2RBR2FtUV83RkQ2SVpSazdNOGVzUVNqWVBac3U3QlE0ZGtXMzBYTVNmQlJYS2R1VnVQWVB1N0hnNG5JNERldHhXSHl6S3kz?oc=5",
-      "published": "Fri, 23 Jan 2026 08:00:00 GMT",
-      "summary": "Weather today: Rain in Delhi, snow in Himachal, hail alert for Rajasthan and UP; IMD explains why and what&nbsp;&nbsp;The Economic Times"
-    },
-    {
-      "category": "weather",
       "title": "Weather update: IMD forecasts rain in Delhi today, cold wave in north India",
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWlGTm9lVHhPNGpsaHRrYURVakljcXNlM3hvYmVFUlRlVGdUUVFCNHRLOHM0cFZIUXlGVWpjYTFWZ29nMmFmSDk4VmZRNEo2UDFiTTF0WE40NlVyR25LZGZkczJ1UVFyRmJKVlZhSkt5TXZRRUE1eHdGMHFNMFh4OW5DeTVPRlVNM1o1UUwxeWIwWGVzRDg0WDdyVnY5Ti1xVUFNMU8xUGFXeHFhU2RnZ1NhTHNpQm1lN1dxVzlxVV9UbklWOFVsQmthSW1TVlJPRkHSAdcBQVVfeXFMTXpuVW01N0hYbE5TaGlXNUN6T191N3N4a0RGOUpFanB3aVpMaFVDcFoxS1VHdXBVWW1YR3hKZEhLT2JobG5QNkV2UzNpTlp5OVBwbzdmcFlqWVdyZUY2UEN4aGdKNmxRNmgwR2FmUHA3X0JMcjBKcGNiNXkxRWFjWlpzbEZBaGVDLVJxblNsYllkMTZweE16bjB5V3dpZVZfaGJ5U2ZkYWRCamxMSFJoYUJzXzdfdFF3dWRWVnk0THZPMWpYOUNETDQySFpmWkhWVkVJQWQwUlU?oc=5",
       "published": "Tue, 27 Jan 2026 08:00:00 GMT",
       "summary": "Weather update: IMD forecasts rain in Delhi today, cold wave in north India&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "category": "weather",
+      "title": "Weather today: Rain in Delhi, snow in Himachal, hail alert for Rajasthan and UP; IMD explains why and what",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdE9DU2ZjdDgwMkFtMlc3Z2Y2MEQ3ZG1aM1lKWUEyY0czTDA4V1ZubVM3LUg0SDdCeGJYSlY1a25IWGtKRFdFTHRVMWM5WGNCMDJBYXB2TkpwYms1MUZBZTF4ZUpWQkxuVTNxLWpWdTM2aGhSMEpPXzM0RG00dUtoVTlPSUp5TW1tdUdLbWlPYUV4V1J0MDZYd2tQM3F2SWU3MWdyNVhYUEZPamZ4bVlKa2pJT3JhYnpxZkE0SGs1MDhPR2V2NmlJRUlUbGZ1NkRoTldWaG5CWG9ZRE9vOFF4LXFrR3loVE83c0txZDB0alJEZWFGWkNkaVNNbkw4Z3RhaXNhNWgyaWNkLXczNWxLV1lkd3dUOGhOQ1dLT0JtSFFwX21EZFVPUWdFZ9IBsAJBVV95cUxNVHAzOXVyUnp3ZUZ2M3gzbkE0UmtTSncwdWd4YnVQbzI2Smw4QUVUQkxudjdjMUZVWUFrT3VuUFhnYS0yZUtvODR3QXFHR3JtR1Bia0JBZGhTNEVaN2Q4SE9NU2xSenhmVWpkZUt5Qi1nVFZsU1FkaU9NQmFKMWpCekV6WU9DWEROMFBueDc4MHdZMkpOQW9FVlZLVDBRaXdIRUYwUjlNblhyU0wwd3FSc3ViOGwzWVc4QzlRcTV4Rlpza01FNFZKbGwzZm5CV05mWjE3Z29od0N0WUtabE1KOEw0M1MxSjRFb2RBR2FtUV83RkQ2SVpSazdNOGVzUVNqWVBac3U3QlE0ZGtXMzBYTVNmQlJYS2R1VnVQWVB1N0hnNG5JNERldHhXSHl6S3kz?oc=5",
+      "published": "Fri, 23 Jan 2026 08:00:00 GMT",
+      "summary": "Weather today: Rain in Delhi, snow in Himachal, hail alert for Rajasthan and UP; IMD explains why and what&nbsp;&nbsp;The Economic Times"
     },
     {
       "category": "weather",
@@ -107,19 +107,19 @@
     },
     {
       "category": "weather",
-      "title": "IMD Weather Alert: Heavy Rain, Thunderstorms Likely In Parts Of North India; Hailstorms To Hit Punjab & Rajasthan",
-      "source": "Republic World",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2RaMzVMTm1ZYVdtX0huU09OOVk5aVZUMHU2NzByTGZCUDVBWEFYck5LM2YwLXlJU1BvNlZId3cyMTZVMERXUWw3b2VXd04yaG95U0Vkc3I0NURvZlVPd2pQN3NQM1hlUE9fYjdpaFpBUzZORGdsS1BLcmFGVjA3eWFoRERhMnJEc3FIN0Znb2JTUHdhRVpOQTk3SEU4azZBMFJwbUl0RTl5VWY4S3dOZnlHVdIBuAFBVV95cUxOcGxjcjhEdTFKeFAxZUQzcFc1RTc2T3Exb2gxdWNqWkhLbllEX0hNYUpvY280RmV2RGRBdFpPVmlVeE1OdTRFZ0Z3X2JRYjV1dV81cld3Q1NMcjZEc3hXMGpxb25fYUdUam5zZm5GWU1Zb1ZzdDRfNDl2dmxja3R3cjFUZWFZWlY1WC0wVzliajQxNWtETWRjVGY0NGhPa1lrbnh5bzJucERhaEROZUZONXBtb0ttWmxB?oc=5",
-      "published": "Mon, 30 Mar 2026 07:00:00 GMT",
-      "summary": "IMD Weather Alert: Heavy Rain, Thunderstorms Likely In Parts Of North India; Hailstorms To Hit Punjab & Rajasthan&nbsp;&nbsp;Republic World"
+      "title": "Delhi, Gurgaon, Noida, Ghaziabad weather: Why are rain and hailstorms occurring in northern India despite",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQWh5V2tINEpsLU50MkxxaU1xZnp4ZjNVaGxodXUzaFJTRU9rYmtQR0Z2UDI3LW5GcGNmNjJoalVSR0dTVEp5RHhuaDltZnFXU2p2NURmckFvalc5bk9pb2F0Qmh0MlRJaHo1UzBFQ0dQRENyZ3ZPVmRWLURpSHRURGpFMGdqUHNFLUhFMHhBem9uSC1uczBfeTRCV2M1RWRNX1lrNmR2aFNoSGpZS25FbkRoX2ppUjFqcHpzMDFSeVoxMGNVT0F1MEVYME5yZlBGTGpVaVVWZVZKbWNoOU5NcHliLXBlYkdaalJfWDhiOFFKRkdaeTFfRGR2Q2hYc25GeTMwQ0s4SHVDZEtsYWVwVHRycjFqcTZnb0c3eG00SnpGUG9aVjY4X0Rrb1JqbzdSMjdtb3pESElCdHVYRFHSAcMCQVVfeXFMTTJYQ3JlZGNFN092d3ZUZWlrNGZYQXl3NUtLcHNUR1pDQTBNa3hONWV6NmoxcEw1TGw4bm45aGZJdzctWXBINkpIVEl0SXg0WnFGRXp4V01ObXBtN0tPdGRWT21TZ0RsY2NsQkVnaTJ5bGlDejFUQ3Njd1pSQmRCbVJrNGlFX1dLR3lONWNGYktDamNlZ2NYY0xOSEkxV1dfd1JYNkhLeUpqdEozNjdqaWZLYTBzdnI2NDQ0ZHhDTjRpdVhwWVdjWFUzX01ITWpOTW1wYnAxWHBiVDAxUjBvRVRWVjBqUkxEOHh6ZmRPckN6TzRyRXpOVENiWUlJTVZFbTRiZzZxSG9Ua1pMUGxzSmxlVklWazBtX294bkxsRzFjcmZCYTE1elJIMTFfMzhFcTFvM0RXMUtrcmgyNFVWOVJZX2c?oc=5",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "summary": "Delhi, Gurgaon, Noida, Ghaziabad weather: Why are rain and hailstorms occurring in northern India despite&nbsp;&nbsp;The Economic Times"
     },
     {
       "category": "politics",
-      "title": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts",
+      "title": "Bharatiya Janata Party (BJP) | History, Ideology, Election Performance, & Beliefs",
       "source": "Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ybWdkSzdSUnlpSzhQTlg0ZU5IUkRxa29lalZ4bXBLMGwwN2JTdU4tdEhxU082aEVxVUlqMlpjOWhIU2dwcWhBcWRRbDR1bGVocHVxMnF6SDI3bHFZa0t5cFhtZzg?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "summary": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts&nbsp;&nbsp;Britannica"
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HdHVCTFl6VjREeElOSzZQUFIxdWJfMDNrbTQ2THpSeDN4dEd0RHFEdnNfNTVkWk8yai12Y2J1MENCZmdRSi1YSFE0Q29wV0N3bldkSnFiMlJhbUxUcGVCbFc3a3VhUQ?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "Bharatiya Janata Party (BJP) | History, Ideology, Election Performance, & Beliefs&nbsp;&nbsp;Britannica"
     },
     {
       "category": "politics",
@@ -136,6 +136,14 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbEFxb2dKR29DcGM3c25VYVRrYk51WXJnbGlXSUVYSG9XZDJGZXI3T0U1UG1RbDlaZ3FiSzZMY2RBaTEwTlhGQS1BT0d1WVJaZzlTUkRDVnAycmJ2eWg4bC1KVzM2c0VBMC14S0RDSEJpREVWRXlxTlV3cDcxZjdINWFTNnV4NGhYZU9icWNoVEphMWxCNk1qOE91UHpxWjJtZVZRM1FnbTlEbG1uWGhfVFZaZ1o5eUZHWnFwdnNtLWVSU3FHU3g0d3BCVjNqSXR4ZEdsZdIB2wFBVV95cUxNQmhUaGNGM3AweVhwNkJ5aFJZZDJtSVBpNV9TckpNYlNuLUdWUzhqTDJoMFRJdVlTVU5uY0hTYl9LcXF0Y3VsRW9tQlNrQVQtM3BnWlR0b3QyRnlhTDREMGZBTW9WQXFpakxTVHgzSlZndk5Wb21UN3hJaDV1S241YndwVklxM2I1bXB6cnBvUGlyY1c1WUt6elBRalJmeURub1E1WklZbE9iMmdpT3JRUEtnblc4ckhIRVZBaDRGNlVRMWEyYjZ6OElnX2lXaTY4dG1yT2M2Y3hzbm8?oc=5",
       "published": "Sun, 29 Nov 2026 08:00:00 GMT",
       "summary": "Delimitation in India: Caste Data, Women's Quotas, and the Fight Over Electoral Boundaries&nbsp;&nbsp;Frontline Magazine"
+    },
+    {
+      "category": "politics",
+      "title": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts",
+      "source": "Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ybWdkSzdSUnlpSzhQTlg0ZU5IUkRxa29lalZ4bXBLMGwwN2JTdU4tdEhxU082aEVxVUlqMlpjOWhIU2dwcWhBcWRRbDR1bGVocHVxMnF6SDI3bHFZa0t5cFhtZzg?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts&nbsp;&nbsp;Britannica"
     },
     {
       "category": "politics",
@@ -171,19 +179,19 @@
     },
     {
       "category": "politics",
-      "title": "Dadabhai Naoroji",
-      "source": "Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LTERZb0RnQm9YcVVnZ0owUFpLRWNHbHlXVFVvWGdyVTVYMXEyendOclowSURIWjIzVDNlMVJzU3NvRFc1aFVObVR1d2hIYlVxa01HaDVCemJ4a3d0RklCakg5Yw?oc=5",
-      "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-      "summary": "Dadabhai Naoroji&nbsp;&nbsp;Britannica"
-    },
-    {
-      "category": "politics",
       "title": "CJP protest: The youth movement India's Modi didn't see coming",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiLWpWRFRvUW44Y2hFYWhBQXgtWmI2RTV1RFkyT0NfMXFJVGlDQ0ZHTGM5WGtUaFZZaWQ1ZFBTSk5hRDFDX19ZeEZRc1RMcXpjZElmZGJ4VW9Ldw?oc=5",
       "published": "Sat, 25 Jul 2026 07:00:00 GMT",
       "summary": "CJP protest: The youth movement India's Modi didn't see coming&nbsp;&nbsp;BBC"
+    },
+    {
+      "category": "politics",
+      "title": "Dadabhai Naoroji | Indian Politician, Indian National Congress Founder, Drain of Wealth, Economist, & Educator",
+      "source": "Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LTERZb0RnQm9YcVVnZ0owUFpLRWNHbHlXVFVvWGdyVTVYMXEyendOclowSURIWjIzVDNlMVJzU3NvRFc1aFVObVR1d2hIYlVxa01HaDVCemJ4a3d0RklCakg5Yw?oc=5",
+      "published": "Sun, 25 Oct 2026 07:00:00 GMT",
+      "summary": "Dadabhai Naoroji | Indian Politician, Indian National Congress Founder, Drain of Wealth, Economist, & Educator&nbsp;&nbsp;Britannica"
     },
     {
       "category": "politics",
@@ -200,14 +208,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNandCOXhmLVFqQUJZUzZYUHFBck1kdzU4Y0pkbkpGTmhydTNzUkJPcC1MUm9iVGZCaEl5XzFvTUpXUEg5cWc3V21UYkxlQWtSblJ4ekRVOEdsMHZ2cmpUY3dRWmYxVE1oNjA0OTlaQm5neGJERWlwTGQ3amw3a3I1WXp5a0NtZ2RSTHRYLVNibzJMX2JSXzNKTUU3VTliSEg4a21ha0Z1UUdzOWF6NTVibUs5NUxaWlJxbUdaMkhjazAzUFE?oc=5",
       "published": "Thu, 14 May 2026 07:00:00 GMT",
       "summary": "Delimitation After Defeat: India’s Unfinished Debate Over Representation&nbsp;&nbsp;Carnegie Endowment for International Peace"
-    },
-    {
-      "category": "politics",
-      "title": "INDIA Bloc: Flag issues like theft of elections and SIR, resolve to strengthen coordination",
-      "source": "inc.in",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3dzNEFnU3k3ZlJodWl4bnp4RXQ0Rkp0ZVdtLUNRTVpiZ2dHSTd1MWVlTktINTEwd3BNYUIzaHFiaDZrR1J6RmNSTml3c3dCcEZ2dFAzQWFSdXBZbkg5RkJiYnAxVVlmTkEyakNLYXkyMWYzaHZmWllsc3RJb2VOakRic2lCV000bVZXTkVOTml0QVB3WVJQSGVjVnltS0hMOGdveXBOV2t5RGVOb0RRdTBZXzBOb2p0Ym04M2hFb1pfTWNHaGV4RHRn?oc=5",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "summary": "INDIA Bloc: Flag issues like theft of elections and SIR, resolve to strengthen coordination&nbsp;&nbsp;inc.in"
     },
     {
       "category": "economy",
@@ -240,6 +240,14 @@
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZWRZREpvdENzR0MyOHlMSzdjVGwwUVBQWWY2UTd6SVBfanI4LUlYMVRobmVhMDg3bUtsQnVJdUxKTFBJc0xXUDZYNFZMeDcwa1Zta3FnUTg2ZWVrYmFrbG1TdEVyRnZsYWVHQVo3dnJ5dW1fX2dTQzVQWUZ3bzZUaGR6R3p6TlJQNkxzbkU4UXVXN0ZtNkY1Y0JZZWw0em1sQXo5dXp2Q2ducXh6clpLNFpMa0tIR25xa3BwOTF6MGVaWTVQMGM2N2Y4Rll5cWFfNHhEcm9xSmtpZE1Sc2lTdFJ6QWFOUUhHb21lZjhOQmdwZ2Zqelo1TDU4dHhhU3NYYVMweNIBigJBVV95cUxPR2R5cXdwUzdiMVBfV1ptcHpjWFdxREd1OENvWS12aFVpbWQ0ck1vWFFYNzc0eVdlc0VVYzJOaDRMZHd5Tlc2YjVEOWZoaW5wVG5uRmtQT0h1WmR3aVBXbWpYdG9od0RZeHhLN05hQzNmV2ZOa2tDV0ttSVNQV21DQkViQ0RTaFc5aWVZbmN5TmxpMDhyeGtMZWhDUUotSUs4V0dxcGxnaVdGZy1JQjBueE9uUGI4YlFJQVUyVWVZQlVFekVacXpLSXZQUDNmVFE1LUg1Ymp4RlpNaTEzSDFxeGRxU0pPc0xMcF94MFRuRS1wcndKYVcyNHdDYlUxbVBSY1F6UGEyZ2R1UQ?oc=5",
       "published": "Mon, 30 Nov 2026 08:00:00 GMT",
       "summary": "Explained: What India's GDP beat means for stock market investors and will it take Nifty to new record?&nbsp;&nbsp;The Economic Times"
+    },
+    {
+      "category": "economy",
+      "title": "India GDP Growth at 7.9% in Q2 FY27: What Does It Mean for the Economy?",
+      "source": "Alice Blue",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JcnUtZEFLUTRzZEI0TkxCTkx3NDFjN0RPMDRTRFdGeC1kM1RSdUlBLWVRMTg3enFMX0lOMTA5d0pxYWRPaW5wZVJhM0pmQ1U2Yzcxb2tsMExHS05nX0JZX0FUMW13blB4?oc=5",
+      "published": "Wed, 16 Dec 2026 07:25:45 GMT",
+      "summary": "India GDP Growth at 7.9% in Q2 FY27: What Does It Mean for the Economy?&nbsp;&nbsp;Alice Blue"
     },
     {
       "category": "economy",
@@ -280,14 +288,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVpbWhMUTA2RjZWQzlWVUFORlhzUUF1SnFudWFQUWdiTjl2Z3lTS0lkWE5QTG4wWXZpWGRqbHZXaWV0UkhtN0tnZXFTN2V0Y1NRVGJLNFRaMjVJUElWLXBmMW1DMkFWdEpBMzZsenk1YS1KcE8xd3ctb0FES3NtRGlFZFNreWJsLUVwUTRyXzQ?oc=5",
       "published": "Thu, 22 Jan 2026 08:00:00 GMT",
       "summary": "The ascent of India’s economy&nbsp;&nbsp;The Economist"
-    },
-    {
-      "category": "economy",
-      "title": "RBI Rate Hike in December 2026: Impact on India’s GDP Growth, Inflation and Stock Market",
-      "source": "Alice Blue",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KWGY3V3JXOEhRalZhZnVhWkxJd2ZJSURPNkpxU29Hc1lJSHZpcTZvUjBOUmc2VDg2LUczelFmNjZmU3RtT2pCNXdyYTlmWHVzV3lOSnh4RDJCaExzWTlrVHJkNkxtMFhyc0R6VS1XajVCN2xxZGhPQmZn?oc=5",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "summary": "RBI Rate Hike in December 2026: Impact on India’s GDP Growth, Inflation and Stock Market&nbsp;&nbsp;Alice Blue"
     },
     {
       "category": "economy",
