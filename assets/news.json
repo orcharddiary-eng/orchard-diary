@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T01:40:44.474641Z",
+  "generated_at_utc": "2026-12-29T14:49:43.858068Z",
   "items": [
     {
       "category": "pest",
@@ -42,20 +42,20 @@
       "summary": "PIB Backgrounder&nbsp;&nbsp;Press Information Bureau"
     },
     {
-      "category": "govt",
-      "title": "Agriculture Schemes in Assam for Farmers",
-      "source": "Farmonaut",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yTmZHNmk2RzdCZlQwNzlMbmVMZ21yREtIWWtYdFB1VlNWenp2UmpRdVBjUDRDM0RZREdCWk51MG9aUE5tcUx0aVhNdmpDbnp4VDZ0dEFHRGd0S1FrZjFTMGVaOXBLVVlSVkJzdHBSWDg0Z2hxM2pmLUZEck9tX2c?oc=5",
-      "published": "Tue, 23 Sep 2025 07:00:00 GMT",
-      "summary": "Agriculture Schemes in Assam for Farmers&nbsp;&nbsp;Farmonaut"
-    },
-    {
       "category": "weather",
       "title": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNem1QdUNwS2hRYWVVMExNTm1QdGZya2FXaDFORFhQX1FaSDN5ZjlDeTQ0dXhmaXdyLXN1WmIydDUzbExDZEJ3NXI2NkxNWkFka1Y1VzZ5TE8zYk9xYjVpNzhic00xbUluNG1vX2hpclgyZVc0eUtxRVZJYm9jMktfUTk2NHl3dXRUOHh4Qkl3cThnZjVRSUZ0dUEzdmlpeXRrVXFiQU9vTTlnQkRENlB5b0JVUzU2WHllVW5JZU5GdE91aEMzWU9GM19wSXBLREFkZUw4TUVQdFNFSW9rRjRhUFYycWRfWnJveTl6c2NHbEdJV24zYmlUX1pPYmFyTndNVkxSczVn0gGLAkFVX3lxTE0yQ2ZhTVROYWN3TkZqR3N1TzgwNlkyUktqLUVsTmdDR3ZYczJ5TFpnTjR1OTV3OUJvNHk4QUV6cnNGMTVkeUE3OXZRc2N0VG4yeXhGS2RieUFNblkyRFZEWHNzS2dzTXFjejhTb1VURmFBNURZaFg1aml0NkJVcXF2cDhnSEhha0xRUUhpX3lRWUJjendOeVBybEpDdGRFbVdvZ08wd1hsYUZyUWQ3QjlpV0t2VXlZYWVFcHE4VHJBVWgzT0RENllzY1V2TVl3dXZtR1dsQnozenl1RTVrMDF6ZHdTSzZubUZiaE5Eb0ZFUWo5RWwyYWNOcG5KM24zNk0zMmJydEFhTUxKdw?oc=5",
       "published": "Fri, 25 Dec 2026 14:41:42 GMT",
       "summary": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast&nbsp;&nbsp;The Economic Times"
+    },
+    {
+      "category": "weather",
+      "title": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar",
+      "source": "Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEk2Q3NqTU9ET1plVVVLdHN6MGZCTk1FX21UdlNRcWxEZG1MeWl0YXpLbmhZWF9KMGhva3YyWWNRcHoybDd0WXNRUGpMT2Vud21KOFVmZHpyNUYtdE9kaGRKY2lZblZqT2cyVmdsOUpKSlFuUE9QX1VudmFSeTlGbE1aN2lBTDlpMkltUHRtQTkwTWRkMXo3eHhyYW1VUnJ6V0o5MmZVbE5GVm1o0gGyAUFVX3lxTFBFeTZkb1d1ZFRfUTBBRzdwSlpJdTNPRGNaSkt6eDE4a3Z1a0tkaE9hbkxxVlVWRWtuZ3N1YXNWT3VfLUpQbW93YjQ1WVp1M1pHR3RXbU43TFBhZ05ST285d2xYU3ROUmNOX3FKU01mbjloc0xwalRVWUh2Y1NuTldCc0thNEJGckFnMTBpX1ZoaGV2LUJvWHBiSkZzUGRDTVdNUnp3cVNyZkItejFZSnh2dXc?oc=5",
+      "published": "Wed, 23 Dec 2026 11:59:33 GMT",
+      "summary": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar&nbsp;&nbsp;Dynamite News"
     },
     {
       "category": "weather",
@@ -123,14 +123,6 @@
     },
     {
       "category": "weather",
-      "title": "Delhi receives highest Dec rainfall; ‘orange alert’ for snowfall in Himachal Pradesh | Updates | India News",
-      "source": "Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXlBaGlsY1Y4a2lBNG5CX0d6Zk9kQ1ZwSDQxRTB6OGY5NGFUUWJxcWprN0dBUzhXcXBVYWliZmpHeEU5S2RyWnFZaUxNZkluZUlmLTZKdWlWei1IQ2RnVE9XTnVKRE5XQngzaENRN2xvMGxvaEFBZnlJMEtsemVLaDdtNGxaTEFiOVhMNlNWVUtWeld2aGVSY2E1Q0ZMOERSS2JNbUUxUlY5Y2F6anQ0UGlReGlkR19ybW9TTTdMUllwMmVMUHdoM2Z5aHhfVldMUm9ZQnN3cEZ4VkpXcFJ3aEhJUGozcm_SAewBQVVfeXFMUFZHVWdTcVlWa0h6VWJvRHBBMUhWU0FZYTRnUFo3R3c0RW8xbVMtTk5RcThFMHpXa2hvTlJuWnlzc2RYY1FyN3JqNGtXMWdjN3FVQkdta3VDaml4Y1VvSENCeFlXcEYxdk1NWGduWmQ0UzZoQnc5M1JodjRvWDZ2bGVJelNqYjQ5R2hmaGM0bVdVQjllR1J4X19kcWNuaHdRdVF0V2hRNmFla2FtZmV5bHVpQmhmMXNWZUhYUEJWZzZDVjg5a3VXazV3ZkNIS2ZacUJmbEJKRXVkbDVRZDdtMnZXQkwzS05LMHFBNVM?oc=5",
-      "published": "Fri, 27 Dec 2024 08:00:00 GMT",
-      "summary": "Delhi receives highest Dec rainfall; ‘orange alert’ for snowfall in Himachal Pradesh | Updates | India News&nbsp;&nbsp;Hindustan Times"
-    },
-    {
-      "category": "weather",
       "title": "Rain, Hailstorm Weather Alert: Check what IMD has predicted for Delhi, Himachal, Uttarakhand, Punjab, Hary",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTzFTN0FzVm1OMlhuSkRyeU8yajZkRWhRU0ZEdkYzLU5JUF9kUFFhbGRqcGFLOWlfNHY4c19ORjdXWDctUHJZbXNIRjNTMmxreGktQXhMdXVfdy00NHA0OXc3S3djOGpTTGpvZGVWc1o2bjJfazBjczU1eFB6RTdxcFIweF8zeGpWd3RYT3lQTzVEem1PSnFOQWMxWlBkYzdrRnN6YnZ6UGZnd1FlVnJKU1h3U29Rc0lsZmNFSFBaQ0hXSU5HbkxBWEh2WkV2X1JpZGpMN3E4X1VvZkRMZ1FFT3l0Yzd6QWgxR1Bjb3ItVjlyQWZfdDF5WmozWnlmZUtHZ2Vhenh1eURpRzVYRzVva0hyb2htNjhPUmZUUk1MbER5aW1WVkRkWnRR0gGvAkFVX3lxTE9zR0FEQlRQNGFRZF9sTkZkZU5MS3JBemVZVTI4V1dlR0ZyNGVLWE9DTFpWRkRlVWdsakJwUkNRX3VBZGZPZjhRRWF2ZGYwUVc0a0txaFAtWGJJQ1RvX2pSU0hQQ1dZMHktS1VmQmxjQ1pjVXBqbTRiS0p3UlV4T280TkV2eWRVRGVVZ01PWkZ2SjgyaUgyelhVTWRobElZOWJVX3B4Z3hEX3NlbW55TThZbFZuYlJnM1ZYd3NacUVhekEwVWVqV0prbHZfVkdNYmlkcnhrb29KRjd5bnJId1F1dXV5QzA1YkQ4aE1FUUZvaUFpc0lDMFl2Mml3RGtCQVQwZW1QTzZPRzAxTE1iVUswMElEZGVpcmlRN0Y1MHF0dTBXTHhtenlXd1BGQzA1WQ?oc=5",
@@ -147,19 +139,19 @@
     },
     {
       "category": "politics",
-      "title": "Bharatiya Janata Party (BJP) | History, Ideology, Election Performance, & Beliefs",
-      "source": "Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HdHVCTFl6VjREeElOSzZQUFIxdWJfMDNrbTQ2THpSeDN4dEd0RHFEdnNfNTVkWk8yai12Y2J1MENCZmdRSi1YSFE0Q29wV0N3bldkSnFiMlJhbUxUcGVCbFc3a3VhUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "summary": "Bharatiya Janata Party (BJP) | History, Ideology, Election Performance, & Beliefs&nbsp;&nbsp;Britannica"
-    },
-    {
-      "category": "politics",
       "title": "India wants a bigger parliament – but who wins, who loses?",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5",
       "published": "Wed, 02 Dec 2026 08:00:00 GMT",
       "summary": "India wants a bigger parliament – but who wins, who loses?&nbsp;&nbsp;BBC"
+    },
+    {
+      "category": "politics",
+      "title": "Bharatiya Janata Party (BJP) | History, Ideology, Election Performance, & Beliefs",
+      "source": "Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HdHVCTFl6VjREeElOSzZQUFIxdWJfMDNrbTQ2THpSeDN4dEd0RHFEdnNfNTVkWk8yai12Y2J1MENCZmdRSi1YSFE0Q29wV0N3bldkSnFiMlJhbUxUcGVCbFc3a3VhUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "summary": "Bharatiya Janata Party (BJP) | History, Ideology, Election Performance, & Beliefs&nbsp;&nbsp;Britannica"
     },
     {
       "category": "politics",
@@ -171,6 +163,14 @@
     },
     {
       "category": "politics",
+      "title": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts",
+      "source": "Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ybWdkSzdSUnlpSzhQTlg0ZU5IUkRxa29lalZ4bXBLMGwwN2JTdU4tdEhxU082aEVxVUlqMlpjOWhIU2dwcWhBcWRRbDR1bGVocHVxMnF6SDI3bHFZa0t5cFhtZzg?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts&nbsp;&nbsp;Britannica"
+    },
+    {
+      "category": "politics",
       "title": "Narendra Modi’s government pushes for a bigger parliament",
       "source": "Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUJrSHEyNlJEN1Z2RHRJeWdjc2QxZERkdkRMS1ptdmNERlBPUFNseDQzZU5peXhxaGJrNVdSY3d0c1NaT3ZLYTFqRk5ET1NnUW8wdXdyWlpJNE5LYnJWd29DUDBkREhWa3BCQ1l3eHd3TUF5NzRpcVNFZlhTM01xNmxqM18?oc=5",
@@ -179,11 +179,11 @@
     },
     {
       "category": "politics",
-      "title": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts",
-      "source": "Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ybWdkSzdSUnlpSzhQTlg0ZU5IUkRxa29lalZ4bXBLMGwwN2JTdU4tdEhxU082aEVxVUlqMlpjOWhIU2dwcWhBcWRRbDR1bGVocHVxMnF6SDI3bHFZa0t5cFhtZzg?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "summary": "Explained: Delimitation in India | History, News, Bill, 2026, Lok Sabha, Result, & Facts&nbsp;&nbsp;Britannica"
+      "title": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93N0NWRldoMEhNaXhNWW56aWtQUm5OdWRveUViVjJqdXZQMHEzQ3U3UWRGV0NldUtzRFV5S3JLd0FYR3A5VnBndzM2a2RLTlZoS0tEVE5UQlZfd0k?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "summary": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha&nbsp;&nbsp;BBC"
     },
     {
       "category": "politics",
@@ -232,14 +232,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3dzNEFnU3k3ZlJodWl4bnp4RXQ0Rkp0ZVdtLUNRTVpiZ2dHSTd1MWVlTktINTEwd3BNYUIzaHFiaDZrR1J6RmNSTml3c3dCcEZ2dFAzQWFSdXBZbkg5RkJiYnAxVVlmTkEyakNLYXkyMWYzaHZmWllsc3RJb2VOakRic2lCV000bVZXTkVOTml0QVB3WVJQSGVjVnltS0hMOGdveXBOV2t5RGVOb0RRdTBZXzBOb2p0Ym04M2hFb1pfTWNHaGV4RHRn?oc=5",
       "published": "Mon, 29 Jun 2026 07:00:00 GMT",
       "summary": "INDIA Bloc: Flag issues like theft of elections and SIR, resolve to strengthen coordination&nbsp;&nbsp;inc.in"
-    },
-    {
-      "category": "politics",
-      "title": "India’s New Gender Quota Law Is a Win for Women—Mostly",
-      "source": "Carnegie Endowment for International Peace",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEN1MUVjenRhSUIzZW0tQVFoR1ZqVzd4TUF2ZWY4b21NcWs1b2I0WXdJSF9FM3hPRFVOM0FMYjBseC0tM0hGRXJkOERuSUIwbV9nYzcxT2tNVmQtOTNURHY4SWh4S29RSmFBYkVqa0pJSUd0UFdYZ0lXN1Y3T3l1U2lYU21oY29pZHh3T3RiYVV1b0p3Tlhob3Y3dVo?oc=5",
-      "published": "Tue, 26 Sep 2023 07:00:00 GMT",
-      "summary": "India’s New Gender Quota Law Is a Win for Women—Mostly&nbsp;&nbsp;Carnegie Endowment for International Peace"
     },
     {
       "category": "economy",
@@ -299,6 +291,14 @@
     },
     {
       "category": "economy",
+      "title": "RBI may deliver 50-bps rate hike on December 4, then pause: HSBC's Pranjul Bhandari",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOR0FiaVBHMGk4YnRiN3hKczB0OXZ1bGlJYllTNm9WM3UyMGJTUEM3R2I1VEhQYTNKQUJhR3owY29nM0d0anlhdEwzX3ppM2tSbUtxOV95Qk56aHBtX2dkOTE3NzRqXy1zTGJPRWc2MS1sekpEZ3F6WFljUWVyaGFsd2pxeFV4M0Y1YmI1b1puNEl5N3VmWXFDdEVUTjVnTklFT1hxMXpWY1l3RUZoSVpKS2E3SEhnX2VRa1dWNEVmYWVVbU5XbGdCTUZjTzExQXYxSlVUMkdfVl9HS1BvSnZMbmJxM2lMaUd2Q2Nxci1hajd6REhWNUdudmhxTkdzai1pdUVfUkFyUDlabC0tU1Fuc09NVDl2aUxRYTAyMU9DR2ROVzcxTXU3bUFLellmbWVXbW43NmszX2tiQdIBvwJBVV95cUxNQzJCMDJvM3dYZGh3TlNCeDRUVWphdzc0VHRCY3QxWjhpV3FHMmZnR3p5eENlUUhoZTV2Z042aFB5aVpLd3FVd0NiS2NwRUtGWFktNHZOQmZOWDMwdlFWRy1vMExUb2V0a0FRcXA4R2w0VzZraUhEX3lJblNwRTBZUVF5YUxmOUo2bXdoTzQ2aXVTWDV4bDdmU25YenU0c0I0cjZhdEJYOF8tbi02UWdtV3AyWHZPSWNrSlhCV1EzSGFTaW1iUEI5bEJzTy01TGU5VWdZakQzMkljY3ctV2Y2d3VodmdNMGh4VU81N0diUzhOaElXbkNmdTZrR3lEWGMzd25vbjJTVkxYVUV2Tkt2VFVsalRobmxob1hSUzM4eWVlZzIyUjQzZkNPaEZqay1KYVcwSjVJajhYWU9tb2ZZ?oc=5",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "RBI may deliver 50-bps rate hike on December 4, then pause: HSBC's Pranjul Bhandari&nbsp;&nbsp;CNBC TV18"
+    },
+    {
+      "category": "economy",
       "title": "8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28",
       "source": "NiftyTrader",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TdjU1T2RPZWRlZ2gwTUxpT1c0V29TZXJzQ0lxMU84N0gzazl3aDNpYVN5R2RqUDNOSHgyRUFCZ29BVjF6dHNXNjVqNDFNLXdpVGllZDUyZFFQMk11ZkRHWlNOX3g?oc=5",
@@ -312,14 +312,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdUlpZERrZGItVFh2OVgtMzN4MjUtRlR4SjhTdTBYQXRyMWNYRHpuNFo1MmRnMUV4aENrd1B4WkFxbG9tWmMtSXc5ek9lU01zWUJmbWp3WlpSYWZ0di0tbmpicGM2aU1fdUJQSk03eXE0UDM1azVScEVncU95LW85N0xoajJiY3N4dF9OWlROMUFfTUZoVjFwcWw5UHRNT0lPSE01aDFSZXZwcUNvZlFtNVZTZzV3OS12Zk9teVRyMFFSdEtmOWRTNTRuRlAzdGZjSUxzUUM2VXNQM3JoN1lIQ3FfY01hSGFM?oc=5",
       "published": "Wed, 05 Aug 2026 07:00:00 GMT",
       "summary": "RBI Policy Update August 2026: Repo Rate Unchanged at 5.25%, FY27 GDP Growth Raised to 6.7%, Inflation Forecast Cut&nbsp;&nbsp;India Infoline"
-    },
-    {
-      "category": "economy",
-      "title": "The ascent of India’s economy",
-      "source": "The Economist",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVpbWhMUTA2RjZWQzlWVUFORlhzUUF1SnFudWFQUWdiTjl2Z3lTS0lkWE5QTG4wWXZpWGRqbHZXaWV0UkhtN0tnZXFTN2V0Y1NRVGJLNFRaMjVJUElWLXBmMW1DMkFWdEpBMzZsenk1YS1KcE8xd3ctb0FES3NtRGlFZFNreWJsLUVwUTRyXzQ?oc=5",
-      "published": "Thu, 22 Jan 2026 08:00:00 GMT",
-      "summary": "The ascent of India’s economy&nbsp;&nbsp;The Economist"
     },
     {
       "category": "economy",
