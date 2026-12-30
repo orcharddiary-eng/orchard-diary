@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T05:50:47.377878Z",
+  "generated_at_utc": "2026-12-30T13:57:26.899089Z",
   "items": [
     {
       "category": "pest",
@@ -67,14 +67,6 @@
     },
     {
       "category": "weather",
-      "title": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar",
-      "source": "Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEk2Q3NqTU9ET1plVVVLdHN6MGZCTk1FX21UdlNRcWxEZG1MeWl0YXpLbmhZWF9KMGhva3YyWWNRcHoybDd0WXNRUGpMT2Vud21KOFVmZHpyNUYtdE9kaGRKY2lZblZqT2cyVmdsOUpKSlFuUE9QX1VudmFSeTlGbE1aN2lBTDlpMkltUHRtQTkwTWRkMXo3eHhyYW1VUnJ6V0o5MmZVbE5GVm1o0gGyAUFVX3lxTFBFeTZkb1d1ZFRfUTBBRzdwSlpJdTNPRGNaSkt6eDE4a3Z1a0tkaE9hbkxxVlVWRWtuZ3N1YXNWT3VfLUpQbW93YjQ1WVp1M1pHR3RXbU43TFBhZ05ST285d2xYU3ROUmNOX3FKU01mbjloc0xwalRVWUh2Y1NuTldCc0thNEJGckFnMTBpX1ZoaGV2LUJvWHBiSkZzUGRDTVdNUnp3cVNyZkItejFZSnh2dXc?oc=5",
-      "published": "Wed, 23 Dec 2026 11:59:33 GMT",
-      "summary": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar&nbsp;&nbsp;Dynamite News"
-    },
-    {
-      "category": "weather",
       "title": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNem1QdUNwS2hRYWVVMExNTm1QdGZya2FXaDFORFhQX1FaSDN5ZjlDeTQ0dXhmaXdyLXN1WmIydDUzbExDZEJ3NXI2NkxNWkFka1Y1VzZ5TE8zYk9xYjVpNzhic00xbUluNG1vX2hpclgyZVc0eUtxRVZJYm9jMktfUTk2NHl3dXRUOHh4Qkl3cThnZjVRSUZ0dUEzdmlpeXRrVXFiQU9vTTlnQkRENlB5b0JVUzU2WHllVW5JZU5GdE91aEMzWU9GM19wSXBLREFkZUw4TUVQdFNFSW9rRjRhUFYycWRfWnJveTl6c2NHbEdJV24zYmlUX1pPYmFyTndNVkxSczVn0gGLAkFVX3lxTE0yQ2ZhTVROYWN3TkZqR3N1TzgwNlkyUktqLUVsTmdDR3ZYczJ5TFpnTjR1OTV3OUJvNHk4QUV6cnNGMTVkeUE3OXZRc2N0VG4yeXhGS2RieUFNblkyRFZEWHNzS2dzTXFjejhTb1VURmFBNURZaFg1aml0NkJVcXF2cDhnSEhha0xRUUhpX3lRWUJjendOeVBybEpDdGRFbVdvZ08wd1hsYUZyUWQ3QjlpV0t2VXlZYWVFcHE4VHJBVWgzT0RENllzY1V2TVl3dXZtR1dsQnozenl1RTVrMDF6ZHdTSzZubUZiaE5Eb0ZFUWo5RWwyYWNOcG5KM24zNk0zMmJydEFhTUxKdw?oc=5",
@@ -83,11 +75,11 @@
     },
     {
       "category": "weather",
-      "title": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckNldWZCNF9Ed2UwUWd3c21OdkNIVkNfSFZWTHRUY3FTOUdKZ1Q5VGpqMFExdWVXb0xtTGhPTWtKUTdGa3RFclFqemRMUG1pMVhnM2luNTNBeUZ0aFA2QUNrVWY1R2phV0duQXc1SFZkS1d6OXBueXlISE16bkMwUUhzV29qRjBPTkhxcFROZUwzMFRMLW5pcmw0NGh6UUJ4aXNLTG9WeVZVdlRnaXh4cXRUUXBZRk9uOUpTLTNzbExYd1pzWWx1Yl9qajlzdkhLbmlFY1pEVllIVWFyTHhzM3ZLejhKcFdvdmxFSzk2RHNZLTJRb3JWQjZGUWI1ckJQRVg0TkhkdXFaZ2J4Yllz0gGUAkFVX3lxTFBmc1V1bE1Oa2NRUUdiRkFwUkxhODY4N1VJcVhtR216OUJaSzNzMTNrVEpTdlRtT0Zsc0c1UU5fd1ZGZkJ0aFNHUU1KNFFvUWdWMVlxRm85NEVFcDJLWmo2RmZvQlNzdEVwc3lLSDZtZndsOUxOVHNTRU1iN0dpMDQtd1lYQjRjTzVaTnh0TmtOYkkteFVHWW1tbkJfd1BiVDJOUjUtUDVVX3VacmdRZWlhUTFSYnRReXpQYjcyZkxnNEItNldkZHhFVHVsMENZT3piVEFzd3JTM2JhMnVvT2t2WjVEaUxmVFcwSHdtSEViVGJmbEZUVjJVNW1SeHVmeFNVNl9wdWZjWk5kVm9VUTNabl8wSw?oc=5",
-      "published": "Thu, 24 Dec 2026 16:00:28 GMT",
-      "summary": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast&nbsp;&nbsp;The Economic Times"
+      "title": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar",
+      "source": "Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEk2Q3NqTU9ET1plVVVLdHN6MGZCTk1FX21UdlNRcWxEZG1MeWl0YXpLbmhZWF9KMGhva3YyWWNRcHoybDd0WXNRUGpMT2Vud21KOFVmZHpyNUYtdE9kaGRKY2lZblZqT2cyVmdsOUpKSlFuUE9QX1VudmFSeTlGbE1aN2lBTDlpMkltUHRtQTkwTWRkMXo3eHhyYW1VUnJ6V0o5MmZVbE5GVm1o0gGyAUFVX3lxTFBFeTZkb1d1ZFRfUTBBRzdwSlpJdTNPRGNaSkt6eDE4a3Z1a0tkaE9hbkxxVlVWRWtuZ3N1YXNWT3VfLUpQbW93YjQ1WVp1M1pHR3RXbU43TFBhZ05ST285d2xYU3ROUmNOX3FKU01mbjloc0xwalRVWUh2Y1NuTldCc0thNEJGckFnMTBpX1ZoaGV2LUJvWHBiSkZzUGRDTVdNUnp3cVNyZkItejFZSnh2dXc?oc=5",
+      "published": "Wed, 23 Dec 2026 11:59:33 GMT",
+      "summary": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar&nbsp;&nbsp;Dynamite News"
     },
     {
       "category": "weather",
@@ -96,6 +88,14 @@
       "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNU1V1V2hsWVd6eWNpLTBMaDBMSEppNjRpX3RjS0JNdjVNc2h2NUpLei00bVprOTltbjkxc2N0ZWE0LVpLY3FrT2xqN1VaaDZGeFprbW40dlVRcVJQakREMnQ5cXhIcnFRaGZnejNLdVNqSHE3TElMNk9NQ0pzVzY5UjFVZEZLbklnVFlvdkl2YS1TUnNFdk5BZWhnbGYtLWtja1lsSTd2MHpzVWtkbF9IdzJqOUZUYVZvcHpWbFpkTzlHS2ZyLWw3ek5SYThVTE53NVZVZHJWRl92aXJfb0lfU1JkcVREclBkYl9hY1dQTlNKdTVuOXMwUVVXbGJEbVNDZnRRRXRwbXBZQlRkZ291RE0yWmJaMlllQUk2Z1AzNzBVXzdFLUJ4M2dPSnE0ZVg2MkxoY3NzUE1FNDTSAcACQVVfeXFMTWZ2akFEOHVFUkxlUUlzQ0VRUnBGbmVFa19aeE9tcjEwMDlfRTdGamFQdDZRYkdmVkZ0dzNNbjJYaFRoSXZWZ2F1dGtKVGVoX1k3QkpkNDY4TzJhcVo3OGJ4X0tZaFpQandjRXJwYWVJVUktdXJER2d5QkhUNkRkUVZSclQ3RTFQMkVjY0V0TlMxR1RRQV8tMmZvRkJJUzFvdEVNUmlZRlpzZV9UZl95MEp2cU56M29sOE10MThnc0JEVGgzdm9kMHVRaXNGTnZPU0o0RXhEUllhU1hmTVlGUG5aeWZEaFVYRXI4WkJSUm5OTWJ6OTNIMElmeXkybHBzcjlyUnNQMVNjaTNncV9SbUxKSmVCNFFVWmpBVVZQZ0hkbXFOTlg4RTJDSlhsTGg2TXdtaVlqTWFCRnVLeFJFcEs?oc=5",
       "published": "Mon, 28 Dec 2026 02:05:16 GMT",
       "summary": "Weather Today, December 28: IMD issues fog, rain and snowfall alerts across Delhi-NCR, UP, Bihar, Rajastha&nbsp;&nbsp;The Economic Times"
+    },
+    {
+      "category": "weather",
+      "title": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckNldWZCNF9Ed2UwUWd3c21OdkNIVkNfSFZWTHRUY3FTOUdKZ1Q5VGpqMFExdWVXb0xtTGhPTWtKUTdGa3RFclFqemRMUG1pMVhnM2luNTNBeUZ0aFA2QUNrVWY1R2phV0duQXc1SFZkS1d6OXBueXlISE16bkMwUUhzV29qRjBPTkhxcFROZUwzMFRMLW5pcmw0NGh6UUJ4aXNLTG9WeVZVdlRnaXh4cXRUUXBZRk9uOUpTLTNzbExYd1pzWWx1Yl9qajlzdkhLbmlFY1pEVllIVWFyTHhzM3ZLejhKcFdvdmxFSzk2RHNZLTJRb3JWQjZGUWI1ckJQRVg0TkhkdXFaZ2J4Yllz0gGUAkFVX3lxTFBmc1V1bE1Oa2NRUUdiRkFwUkxhODY4N1VJcVhtR216OUJaSzNzMTNrVEpTdlRtT0Zsc0c1UU5fd1ZGZkJ0aFNHUU1KNFFvUWdWMVlxRm85NEVFcDJLWmo2RmZvQlNzdEVwc3lLSDZtZndsOUxOVHNTRU1iN0dpMDQtd1lYQjRjTzVaTnh0TmtOYkkteFVHWW1tbkJfd1BiVDJOUjUtUDVVX3VacmdRZWlhUTFSYnRReXpQYjcyZkxnNEItNldkZHhFVHVsMENZT3piVEFzd3JTM2JhMnVvT2t2WjVEaUxmVFcwSHdtSEViVGJmbEZUVjJVNW1SeHVmeFNVNl9wdWZjWk5kVm9VUTNabl8wSw?oc=5",
+      "published": "Thu, 24 Dec 2026 16:00:28 GMT",
+      "summary": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast&nbsp;&nbsp;The Economic Times"
     },
     {
       "category": "weather",
@@ -227,14 +227,6 @@
     },
     {
       "category": "politics",
-      "title": "Inder Kumar Gujral | Biography, Education, Party, & Date of Birth",
-      "source": "Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wTVlWRU15RjN2Q0pPS0ZETVpiY2czcVhIT0JRNTV5T0l2VFpfbXBoRFdMQkdKYjI2dTJ6WjlVWUdHTkplZWdLMVktajNNdHNDbURZNktmYy1PenB5WEd2dHVKeS0tUQ?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "Inder Kumar Gujral | Biography, Education, Party, & Date of Birth&nbsp;&nbsp;Britannica"
-    },
-    {
-      "category": "politics",
       "title": "After Modi: Political Leadership and the Future of Indian Foreign Policy",
       "source": "The National Bureau of Asian Research (NBR)",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMVlZSW1weEttZ3FvbTc0SW5uQ3NPVlotVnNMYTZfWTIxbzFqR1BycC03MnN5c25uamdneEZFNGVzb0RWWElkYWFBWHRuczNoZW1ocW9qVE9WajlMbDNFNTdtcEx0V3U0OU10c1ZEU1NwZVhJZi1tSklmczNjVHFHNktXcElXMmxCaDZ5UE9Hc1VfVThYbFFPa1VlS2xBcGh3eUszR2hTWQ?oc=5",
@@ -250,76 +242,12 @@
       "summary": "INDIA Bloc: Flag issues like theft of elections and SIR, resolve to strengthen coordination&nbsp;&nbsp;inc.in"
     },
     {
-      "category": "economy",
-      "title": "India’s financial markets in a changing interest rate and inflation environment",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTVA3WE9hZFMxWklWMWxvbXVHTWs0UVRTM2dWMlRFcTNNLWFhU09odnQ2ZFJZRWtKcm13TmFtMzNHQ3d5cVR3RjRxT25KLTRRV1JFd3lRZXJGSTZLbzZpYTc0X2VBVkprRzFrRHdnN21XVm4tamFkN0ZURURfdWpyVHQtVjd3ZHdSVDFsZkUxRjVMTEVVbTRwQjlxWVhtNXF0RmhsM2VXOW9Fem9vYVVrb19HSDZyU3A4UGxJWFZOS0tBdUd4YWpSb21XNjFoalE2S3hNZThIRnNqa0xmNEhHUHJfY09qVEXSAewBQVVfeXFMTXZhalpsMVcxQzVhX2Z1T0FZSm5YS0pkTV9xelJ3N2hPXzZwX2tIRW1HS2VDa19VYXotcWJVYlF3YWtaZ0VOa0VTYU9ZbHRobFE5QzlFVWhrcER2MEVvYVM1SmEzSkxfR0dScE9OdnJOeEZwTWw3Q19wOVM4amV2c0tHSTFiT3ZtRkp5cU1oYmJMYjVhSzhoS0RCcjhGdDdfUjJkd1hBZERwdlp4ZkRzc0x1MlZ5dG5jM0I4bjZrQ05CdmV0UWtqLWU2czl2Q3ZRSzZaY2I5UlozOWtXdnUwbjlYbTQ2TW81Ul9PTUg?oc=5",
-      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "summary": "India’s financial markets in a changing interest rate and inflation environment&nbsp;&nbsp;The Economic Times"
-    },
-    {
-      "category": "economy",
-      "title": "India's GDP growth beats forecasts as consumers keep spending",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "India's GDP growth beats forecasts as consumers keep spending&nbsp;&nbsp;Reuters"
-    },
-    {
-      "category": "economy",
-      "title": "8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28",
-      "source": "NiftyTrader",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TdjU1T2RPZWRlZ2gwTUxpT1c0V29TZXJzQ0lxMU84N0gzazl3aDNpYVN5R2RqUDNOSHgyRUFCZ29BVjF6dHNXNjVqNDFNLXdpVGllZDUyZFFQMk11ZkRHWlNOX3g?oc=5",
-      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "summary": "8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28&nbsp;&nbsp;NiftyTrader"
-    },
-    {
-      "category": "economy",
-      "title": "Why Did RBI Deliver A 50-Bps Repo Rate Hike When Economists Expected 25 Bps?",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObXlvUkFJWmpwZU9vbXpLTEVqYlNuLUY2Q0VUR2MwR1gyRmtPZFpoVWpqT1NqaXIyYVhua20yVDF2azVBTV91TW51R3E2bDh6amZycUcxVXZZUG1KNXVhYlRiY3NoZmNJOFloN3ZMcXJwcmVPYkdITHVYZlVNZWVScEM5SHZLS1NicW96bEdoOGNTUnVIUVdCUHhMMmFEZHZLVlA2Yi1CS3Z6dkZZMWVhaTNQU3NvT3d0U2hJT1cwbWtiNHZkX3k1S25TenVIOHVvbFo1SlZ5WF9zcG02Yi03cW1FMjBxYi1GeE84Q2tMX1lTdlQ1RDQ1ZHVrZ1VpY3N6ZDdMMV9uekJnSTFST0ZFeDRMZ9IBmwJBVV95cUxONmZoWVRQUE5xMTZNZ3l1elFLY2dXM2dGRXNZYUJ4QTdETUNETlJwb1J3enVHT2dpMENMU3ZaME1mQllZbi01LVNGMHV1TkplMVdlbVFXbXRVZENTVFJodmd3QnNaYl9VaVdPQVVFcmdjUllXZ0k1bE04RjBIVmFBQnM4a1hYZC1oQWV4WEd2SW9iWVRRS3dzRlJhckFOcmFKMUVITURSQms3R0F0MnhURk9ueEtmMURCQWRwMkdsN1N0anFROWlBT0UyaVh4ck5LMXRyUHY3ZDZZNjBHUnNzbFRQbTQ1T244YkxVLVBqNXlvMU9KbWtZTkRmUUpqcFRFRmdEQjk2T1BQWklLMXFGc2NpT2s4UlJ0Z0lV?oc=5",
-      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "Why Did RBI Deliver A 50-Bps Repo Rate Hike When Economists Expected 25 Bps?&nbsp;&nbsp;NDTV Profit"
-    },
-    {
-      "category": "economy",
-      "title": "RBI may deliver 50-bps rate hike on December 4, then pause: HSBC's Pranjul Bhandari",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOR0FiaVBHMGk4YnRiN3hKczB0OXZ1bGlJYllTNm9WM3UyMGJTUEM3R2I1VEhQYTNKQUJhR3owY29nM0d0anlhdEwzX3ppM2tSbUtxOV95Qk56aHBtX2dkOTE3NzRqXy1zTGJPRWc2MS1sekpEZ3F6WFljUWVyaGFsd2pxeFV4M0Y1YmI1b1puNEl5N3VmWXFDdEVUTjVnTklFT1hxMXpWY1l3RUZoSVpKS2E3SEhnX2VRa1dWNEVmYWVVbU5XbGdCTUZjTzExQXYxSlVUMkdfVl9HS1BvSnZMbmJxM2lMaUd2Q2Nxci1hajd6REhWNUdudmhxTkdzai1pdUVfUkFyUDlabC0tU1Fuc09NVDl2aUxRYTAyMU9DR2ROVzcxTXU3bUFLellmbWVXbW43NmszX2tiQdIBvwJBVV95cUxNQzJCMDJvM3dYZGh3TlNCeDRUVWphdzc0VHRCY3QxWjhpV3FHMmZnR3p5eENlUUhoZTV2Z042aFB5aVpLd3FVd0NiS2NwRUtGWFktNHZOQmZOWDMwdlFWRy1vMExUb2V0a0FRcXA4R2w0VzZraUhEX3lJblNwRTBZUVF5YUxmOUo2bXdoTzQ2aXVTWDV4bDdmU25YenU0c0I0cjZhdEJYOF8tbi02UWdtV3AyWHZPSWNrSlhCV1EzSGFTaW1iUEI5bEJzTy01TGU5VWdZakQzMkljY3ctV2Y2d3VodmdNMGh4VU81N0diUzhOaElXbkNmdTZrR3lEWGMzd25vbjJTVkxYVUV2Tkt2VFVsalRobmxob1hSUzM4eWVlZzIyUjQzZkNPaEZqay1KYVcwSjVJajhYWU9tb2ZZ?oc=5",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "summary": "RBI may deliver 50-bps rate hike on December 4, then pause: HSBC's Pranjul Bhandari&nbsp;&nbsp;CNBC TV18"
-    },
-    {
-      "category": "economy",
-      "title": "S&P cuts India FY28 GDP forecast to 7%, expects rate hike in December",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZk9rU0gxLTZVWVlBbEhPUEtxRXdTSVpuQ3VYcTJxT3J4dzNWU2VQcEdjZlVTMmpUS2xuang4M0Q0bHRjWjVKaG9XaFZqWVdHZWE5eFVRdWxCWnNOWjNSU1VpZk1QX0ZBRnlrdU1iUlpqellIU05mcVZzM3M1WldiWWVNR3oxX0Voc0xXdUlzTjJFN0d4LTFGcU9Ba1otd1lrSWtvYlozY2cwdUhwUEF0RnBJbERnVGxqaEtCSnNIWUlvczNvRzgyVnFueUJlQUd30gHWAUFVX3lxTE9HY1g1U0llTGFLWVAyYnkzdDgzRlUwRlhIWkhxbHNtbXY3VHd5NmF5VElUampaODJmYndRMzVUVEFGZ0h1TldTUlZyUVk3ampHZWNGTUdNbkg1U3EtMnQ0SDFlVl9lRFJuZEw5T3lScnA2RGdlR2pUNVljNmE3c0Z4R1NNSGlBUEV0ei1vazRrSjZiSHlpQkN5RW5rak9GQzVqTGdYeGdtaE5YcW5OQkIwd2RIdHl3NEpLcENodEwtTEhtOUxQeDh0cWpZbHVlUkV2dVVmQVE?oc=5",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "summary": "S&P cuts India FY28 GDP forecast to 7%, expects rate hike in December&nbsp;&nbsp;Business Standard"
-    },
-    {
-      "category": "economy",
-      "title": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaVFLUkdtc2Nrb0lMNmdDQjFQbEhBRDU1V3BBbE5fdzJhNHktRkxCdWtFeGpJYklSY1p3YklZbmdZSWt4ZGVLTlRaY0tOMU9nS3ZqbzZLV1paeFRfdkYtZVhTMXFMcUVqUks3QzMtaXotUElaY1pQRjUtRU0ySURNV3VVOS1KazFOUXViZFpLeklGeGRENzd0QkoxVGVmTGpzRnB4ODI4TU1GZlJxR3paN0k3aEFRcm0tWHhlU3l6SmNrVlNMa2pPLW9LYldWNDdSQjVWZVBBYnJLaTBET241TkhMemE5ZW5JV29MbHM2R1pHcFQ2Y3h2RUF0akZKOTFKbHBNdGNwTUVhQ3JxUHg00gGUAkFVX3lxTFBJLXBqaWI3cmNSejVtNzJCN3gzN2gyR0ZkMkc1YlBfLUUwNk1rWjdPVkczVUtGRzZXaWRReU5tbDVPcXctYm5jQUNmMVlRQjVOd2M2ODdVemkxMEpuMC1scWQ0MlA0RXpfbkxmd1FUNEdnR0lNUVFVRVNUTjlMSWp3ZWRhbEZwMk54RVJhakhDNFJtOGNISUVtcE1xY2VYU3g4UzdLdUhVdERGaUFJdzlRTVFxSk01UVFsTDcycEg5R0tzRWVJUTFVMnpJVEVVZm10VGhJVEltVF8tajFGUFRVTk82cVpzSEx2c2V2alQxZXV6Z1VLRDRhYmZNcjRSZ2Z0NnU2V2Rxam10aXgzakNJZ0tSeg?oc=5",
-      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red&nbsp;&nbsp;The Economic Times"
-    },
-    {
-      "category": "economy",
-      "title": "RBI Rate Hike in December 2026: Impact on India’s GDP Growth, Inflation and Stock Market",
-      "source": "Alice Blue",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KWGY3V3JXOEhRalZhZnVhWkxJd2ZJSURPNkpxU29Hc1lJSHZpcTZvUjBOUmc2VDg2LUczelFmNjZmU3RtT2pCNXdyYTlmWHVzV3lOSnh4RDJCaExzWTlrVHJkNkxtMFhyc0R6VS1XajVCN2xxZGhPQmZn?oc=5",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "summary": "RBI Rate Hike in December 2026: Impact on India’s GDP Growth, Inflation and Stock Market&nbsp;&nbsp;Alice Blue"
-    },
-    {
-      "category": "economy",
-      "title": "RBI Policy Update August 2026: Repo Rate Unchanged at 5.25%, FY27 GDP Growth Raised to 6.7%, Inflation Forecast Cut",
-      "source": "India Infoline",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdUlpZERrZGItVFh2OVgtMzN4MjUtRlR4SjhTdTBYQXRyMWNYRHpuNFo1MmRnMUV4aENrd1B4WkFxbG9tWmMtSXc5ek9lU01zWUJmbWp3WlpSYWZ0di0tbmpicGM2aU1fdUJQSk03eXE0UDM1azVScEVncU95LW85N0xoajJiY3N4dF9OWlROMUFfTUZoVjFwcWw5UHRNT0lPSE01aDFSZXZwcUNvZlFtNVZTZzV3OS12Zk9teVRyMFFSdEtmOWRTNTRuRlAzdGZjSUxzUUM2VXNQM3JoN1lIQ3FfY01hSGFM?oc=5",
-      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "summary": "RBI Policy Update August 2026: Repo Rate Unchanged at 5.25%, FY27 GDP Growth Raised to 6.7%, Inflation Forecast Cut&nbsp;&nbsp;India Infoline"
+      "category": "politics",
+      "title": "The States in Parliament",
+      "source": "Vidhi Centre for Legal Policy",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nQlJIWWNsNmd5YWRUS2M2U3B6eTVQVjg3cFVBc0dQUW9vU1RDaW9IczdBRVE1S2ZnQzc1TlFwTGo1NUY2eExZWTA4bHR1OE13U2JNQUV1WEREckQyaFRuazFiS21icE12RU4tMlB3cw?oc=5",
+      "published": "Wed, 04 Sep 2024 07:00:00 GMT",
+      "summary": "The States in Parliament&nbsp;&nbsp;Vidhi Centre for Legal Policy"
     },
     {
       "category": "economy",
@@ -331,11 +259,11 @@
     },
     {
       "category": "economy",
-      "title": "RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcXFxVm1KMkpkVWtEQUpuTFNuWUl2bVN4NTNBVTI2dWRMWWs0WHRseFM5MW5acGJEZzN1NnE1dGZjdWtCeDJYaW9tUDJwU0tSQzRPczBjWFUxV3hwZHRuT2JvTmZLT0Qtb2xDRzVZUXdDeWhIMkdMMW5kRHRFUE93WGk5aTdIN1JzMDJZUWtGUnBtVjNXRENGbE1Cb2FLQ1Q2RGtlMVBPNDhXNVN3dTdXZVRMWjFHM0RjWWdSVnlVWHd4VXFkQkcxZTJCcmJRTUg1VE5EdjFSUE5ob3MyeUw0RGtRd2dmenAxb3FDODZLTXQ5c0Y4SXlXMkZEVGZsVHJOVlp0ZXE3YS3SAY4CQVVfeXFMUGlEY2JmYVZoR05wT1kxT0dtbjJ0bXF3V3A2STM1eGxtMEtKR1hQcXRMM3lNdHVXM2Mzal9pWE1VNVlTR0VSa0RfV0RFZkt3REozTk9vZmp6Mm1wVmhydklyMTI3RlV6OUNIbVRrZnBlM1RwUUZQazd2TFc2UGV6TTJ6SVVxeFpTbGI3NHpGNGRwV0cxbFFCR0lWN25DR0dfNTNpM1kxUk5iZkxnNTZ5c1lrclFoSFd0YmRIRk5jUWtnTGk1SGNpaVFMdzJVNFRpSVB1aXl2RE82NzFhYzZpVUV2SmFsQ3c1ODhua0RsMjNCMDlXc3pQbjRsQUFWblREeGV1dU1JYXRXS096OTV3?oc=5",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?&nbsp;&nbsp;The Economic Times"
+      "title": "India's GDP growth beats forecasts as consumers keep spending",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "India's GDP growth beats forecasts as consumers keep spending&nbsp;&nbsp;Reuters"
     },
     {
       "category": "economy",
@@ -344,6 +272,78 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RNS1udk00TUloVkRKRlNleUthQWUzRXpUdHRwdUhlcVc0YmRGSTd3eHNucUFYdnNEaXRRZjY3NjlOUzc0OFlNRzFscHpSamZQVlFlUXkxclhfVzVETC1oc1ZVVjB3MF9xVjdpb2RvU0ZKYm5pd3JmUkxn?oc=5",
       "published": "Fri, 30 Jan 2026 08:00:00 GMT",
       "summary": "Economic Survey 2025-26&nbsp;&nbsp;Press Information Bureau"
+    },
+    {
+      "category": "economy",
+      "title": "India’s financial markets in a changing interest rate and inflation environment",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTVA3WE9hZFMxWklWMWxvbXVHTWs0UVRTM2dWMlRFcTNNLWFhU09odnQ2ZFJZRWtKcm13TmFtMzNHQ3d5cVR3RjRxT25KLTRRV1JFd3lRZXJGSTZLbzZpYTc0X2VBVkprRzFrRHdnN21XVm4tamFkN0ZURURfdWpyVHQtVjd3ZHdSVDFsZkUxRjVMTEVVbTRwQjlxWVhtNXF0RmhsM2VXOW9Fem9vYVVrb19HSDZyU3A4UGxJWFZOS0tBdUd4YWpSb21XNjFoalE2S3hNZThIRnNqa0xmNEhHUHJfY09qVEXSAewBQVVfeXFMTXZhalpsMVcxQzVhX2Z1T0FZSm5YS0pkTV9xelJ3N2hPXzZwX2tIRW1HS2VDa19VYXotcWJVYlF3YWtaZ0VOa0VTYU9ZbHRobFE5QzlFVWhrcER2MEVvYVM1SmEzSkxfR0dScE9OdnJOeEZwTWw3Q19wOVM4amV2c0tHSTFiT3ZtRkp5cU1oYmJMYjVhSzhoS0RCcjhGdDdfUjJkd1hBZERwdlp4ZkRzc0x1MlZ5dG5jM0I4bjZrQ05CdmV0UWtqLWU2czl2Q3ZRSzZaY2I5UlozOWtXdnUwbjlYbTQ2TW81Ul9PTUg?oc=5",
+      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "summary": "India’s financial markets in a changing interest rate and inflation environment&nbsp;&nbsp;The Economic Times"
+    },
+    {
+      "category": "economy",
+      "title": "RBI MPC meet: Inflation for FY27 pegged at 5.1%, GDP growth at 6.6%",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNzhNcm5kZUt1ZDBaemVEZTBvbzFHdmtpX1JuVVBlVmtXeFl4a0RidlFhd0xRNk5FZlliWlZ0ZnFiWDNPdG1ad29CX0NKS2hmeXFyclNXUDFOVlpuT2dpRXE0eUVkRGMxV3RjNXJZVERfdXNtdWg4RTNDM1FXc2RtNDk4a3l3ak5zMWhVNGhvYXpMYWRRM21sR21MSlZqZm4yVEJRTnpnYng0ZGNfZnNidGJadk8tMl9jQ1hRRENHYVJoX0laQmxmeHYtcE5SVjA20gHWAUFVX3lxTE1kMGYtRHdEc0RlaHRFU25xUTNWOFN6aFJjVFozb1pDOUpURkRwNXV0SGVmeE1UUUVRemJ4WWdkQ2VXV3BZTWZOc0FPRjA3RzVRTGlXc0JydlNYR3N2LS1Jbjc1ZmVISUFnZHQyc0syVlRpU3pkZl9yNEZabWQ5UE45WTNiM0M0NHhRaE0xWHBzNm0ySGxqWk1GenlWZVZWWDd4enZZVExGWDhOTzZiS1dqVVhTZG83WEFNNDZwcUc1VzRlLTUwamd6b2VxWWN4S3dQakR6X2c?oc=5",
+      "published": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "summary": "RBI MPC meet: Inflation for FY27 pegged at 5.1%, GDP growth at 6.6%&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "category": "economy",
+      "title": "8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28",
+      "source": "NiftyTrader",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TdjU1T2RPZWRlZ2gwTUxpT1c0V29TZXJzQ0lxMU84N0gzazl3aDNpYVN5R2RqUDNOSHgyRUFCZ29BVjF6dHNXNjVqNDFNLXdpVGllZDUyZFFQMk11ZkRHWlNOX3g?oc=5",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "summary": "8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28&nbsp;&nbsp;NiftyTrader"
+    },
+    {
+      "category": "economy",
+      "title": "India posts 7.7% GDP growth in FY26, lifted by strong March quarter",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHBxWW1lSHR1WndaMHlRUWE5aElwaWEyWHpXWUNFZ1J4NzJYZXdCM3dLUlRyNE5QVHlqcDZxSEJZb3c2MGM1dW9fRVBndDFIbEdQRlhlX0hCV0ZrMG9tVzlEeGp3MGgwY2pOREd4b25Gal9YQTZmY3hXTGJnb2I5WWF4MW5xblpiR0FUYzJaN0VFb0pkZEI5bGxyZGZzZDdOLVVnMHNmTXdkS3JDcUR3bEJiUmJRQzJhN1M0MkkwTWtrNURtZy1NbC1nRWVlUENjb2fSAdcBQVVfeXFMUE5BSTNMVUNjMWIxYVZjd3NHbmZxd2pCQjFRZnZycmRQNUdyR3daaXhZeTUyMXV4M0pJQXpYWjY3TVNaZTg1UVZmaGxvd0VrX0F0ZDZ3eER6UGQ2RTRlOFZDRnVjVzc1VGZ5NkRXTDRJbXRkWHVmVWVjRU1qc0k1YVpWZ2djRXh5bXF4c3FmNURTMHRKX3RTUXZuUnVqaU1hR1RoNXVjdDJkWlhDMUxTbElnQWtwT1FXSVhLcDItR1o4OFNhMUt6bDB1SlZxNlk4dVdxZzZISms?oc=5",
+      "published": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "summary": "India posts 7.7% GDP growth in FY26, lifted by strong March quarter&nbsp;&nbsp;Livemint"
+    },
+    {
+      "category": "economy",
+      "title": "RBI may deliver 50-bps rate hike on December 4, then pause: HSBC's Pranjul Bhandari",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOR0FiaVBHMGk4YnRiN3hKczB0OXZ1bGlJYllTNm9WM3UyMGJTUEM3R2I1VEhQYTNKQUJhR3owY29nM0d0anlhdEwzX3ppM2tSbUtxOV95Qk56aHBtX2dkOTE3NzRqXy1zTGJPRWc2MS1sekpEZ3F6WFljUWVyaGFsd2pxeFV4M0Y1YmI1b1puNEl5N3VmWXFDdEVUTjVnTklFT1hxMXpWY1l3RUZoSVpKS2E3SEhnX2VRa1dWNEVmYWVVbU5XbGdCTUZjTzExQXYxSlVUMkdfVl9HS1BvSnZMbmJxM2lMaUd2Q2Nxci1hajd6REhWNUdudmhxTkdzai1pdUVfUkFyUDlabC0tU1Fuc09NVDl2aUxRYTAyMU9DR2ROVzcxTXU3bUFLellmbWVXbW43NmszX2tiQdIBvwJBVV95cUxNQzJCMDJvM3dYZGh3TlNCeDRUVWphdzc0VHRCY3QxWjhpV3FHMmZnR3p5eENlUUhoZTV2Z042aFB5aVpLd3FVd0NiS2NwRUtGWFktNHZOQmZOWDMwdlFWRy1vMExUb2V0a0FRcXA4R2w0VzZraUhEX3lJblNwRTBZUVF5YUxmOUo2bXdoTzQ2aXVTWDV4bDdmU25YenU0c0I0cjZhdEJYOF8tbi02UWdtV3AyWHZPSWNrSlhCV1EzSGFTaW1iUEI5bEJzTy01TGU5VWdZakQzMkljY3ctV2Y2d3VodmdNMGh4VU81N0diUzhOaElXbkNmdTZrR3lEWGMzd25vbjJTVkxYVUV2Tkt2VFVsalRobmxob1hSUzM4eWVlZzIyUjQzZkNPaEZqay1KYVcwSjVJajhYWU9tb2ZZ?oc=5",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "RBI may deliver 50-bps rate hike on December 4, then pause: HSBC's Pranjul Bhandari&nbsp;&nbsp;CNBC TV18"
+    },
+    {
+      "category": "economy",
+      "title": "Why Did RBI Deliver A 50-Bps Repo Rate Hike When Economists Expected 25 Bps?",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObXlvUkFJWmpwZU9vbXpLTEVqYlNuLUY2Q0VUR2MwR1gyRmtPZFpoVWpqT1NqaXIyYVhua20yVDF2azVBTV91TW51R3E2bDh6amZycUcxVXZZUG1KNXVhYlRiY3NoZmNJOFloN3ZMcXJwcmVPYkdITHVYZlVNZWVScEM5SHZLS1NicW96bEdoOGNTUnVIUVdCUHhMMmFEZHZLVlA2Yi1CS3Z6dkZZMWVhaTNQU3NvT3d0U2hJT1cwbWtiNHZkX3k1S25TenVIOHVvbFo1SlZ5WF9zcG02Yi03cW1FMjBxYi1GeE84Q2tMX1lTdlQ1RDQ1ZHVrZ1VpY3N6ZDdMMV9uekJnSTFST0ZFeDRMZ9IBmwJBVV95cUxONmZoWVRQUE5xMTZNZ3l1elFLY2dXM2dGRXNZYUJ4QTdETUNETlJwb1J3enVHT2dpMENMU3ZaME1mQllZbi01LVNGMHV1TkplMVdlbVFXbXRVZENTVFJodmd3QnNaYl9VaVdPQVVFcmdjUllXZ0k1bE04RjBIVmFBQnM4a1hYZC1oQWV4WEd2SW9iWVRRS3dzRlJhckFOcmFKMUVITURSQms3R0F0MnhURk9ueEtmMURCQWRwMkdsN1N0anFROWlBT0UyaVh4ck5LMXRyUHY3ZDZZNjBHUnNzbFRQbTQ1T244YkxVLVBqNXlvMU9KbWtZTkRmUUpqcFRFRmdEQjk2T1BQWklLMXFGc2NpT2s4UlJ0Z0lV?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "summary": "Why Did RBI Deliver A 50-Bps Repo Rate Hike When Economists Expected 25 Bps?&nbsp;&nbsp;NDTV Profit"
+    },
+    {
+      "category": "economy",
+      "title": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaVFLUkdtc2Nrb0lMNmdDQjFQbEhBRDU1V3BBbE5fdzJhNHktRkxCdWtFeGpJYklSY1p3YklZbmdZSWt4ZGVLTlRaY0tOMU9nS3ZqbzZLV1paeFRfdkYtZVhTMXFMcUVqUks3QzMtaXotUElaY1pQRjUtRU0ySURNV3VVOS1KazFOUXViZFpLeklGeGRENzd0QkoxVGVmTGpzRnB4ODI4TU1GZlJxR3paN0k3aEFRcm0tWHhlU3l6SmNrVlNMa2pPLW9LYldWNDdSQjVWZVBBYnJLaTBET241TkhMemE5ZW5JV29MbHM2R1pHcFQ2Y3h2RUF0akZKOTFKbHBNdGNwTUVhQ3JxUHg00gGUAkFVX3lxTFBJLXBqaWI3cmNSejVtNzJCN3gzN2gyR0ZkMkc1YlBfLUUwNk1rWjdPVkczVUtGRzZXaWRReU5tbDVPcXctYm5jQUNmMVlRQjVOd2M2ODdVemkxMEpuMC1scWQ0MlA0RXpfbkxmd1FUNEdnR0lNUVFVRVNUTjlMSWp3ZWRhbEZwMk54RVJhakhDNFJtOGNISUVtcE1xY2VYU3g4UzdLdUhVdERGaUFJdzlRTVFxSk01UVFsTDcycEg5R0tzRWVJUTFVMnpJVEVVZm10VGhJVEltVF8tajFGUFRVTk82cVpzSEx2c2V2alQxZXV6Z1VLRDRhYmZNcjRSZ2Z0NnU2V2Rxam10aXgzakNJZ0tSeg?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "summary": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red&nbsp;&nbsp;The Economic Times"
+    },
+    {
+      "category": "economy",
+      "title": "S&P cuts India FY28 GDP forecast to 7%, expects rate hike in December",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZk9rU0gxLTZVWVlBbEhPUEtxRXdTSVpuQ3VYcTJxT3J4dzNWU2VQcEdjZlVTMmpUS2xuang4M0Q0bHRjWjVKaG9XaFZqWVdHZWE5eFVRdWxCWnNOWjNSU1VpZk1QX0ZBRnlrdU1iUlpqellIU05mcVZzM3M1WldiWWVNR3oxX0Voc0xXdUlzTjJFN0d4LTFGcU9Ba1otd1lrSWtvYlozY2cwdUhwUEF0RnBJbERnVGxqaEtCSnNIWUlvczNvRzgyVnFueUJlQUd30gHWAUFVX3lxTE9HY1g1U0llTGFLWVAyYnkzdDgzRlUwRlhIWkhxbHNtbXY3VHd5NmF5VElUampaODJmYndRMzVUVEFGZ0h1TldTUlZyUVk3ampHZWNGTUdNbkg1U3EtMnQ0SDFlVl9lRFJuZEw5T3lScnA2RGdlR2pUNVljNmE3c0Z4R1NNSGlBUEV0ei1vazRrSjZiSHlpQkN5RW5rak9GQzVqTGdYeGdtaE5YcW5OQkIwd2RIdHl3NEpLcENodEwtTEhtOUxQeDh0cWpZbHVlUkV2dVVmQVE?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "S&P cuts India FY28 GDP forecast to 7%, expects rate hike in December&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "category": "economy",
+      "title": "RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcXFxVm1KMkpkVWtEQUpuTFNuWUl2bVN4NTNBVTI2dWRMWWs0WHRseFM5MW5acGJEZzN1NnE1dGZjdWtCeDJYaW9tUDJwU0tSQzRPczBjWFUxV3hwZHRuT2JvTmZLT0Qtb2xDRzVZUXdDeWhIMkdMMW5kRHRFUE93WGk5aTdIN1JzMDJZUWtGUnBtVjNXRENGbE1Cb2FLQ1Q2RGtlMVBPNDhXNVN3dTdXZVRMWjFHM0RjWWdSVnlVWHd4VXFkQkcxZTJCcmJRTUg1VE5EdjFSUE5ob3MyeUw0RGtRd2dmenAxb3FDODZLTXQ5c0Y4SXlXMkZEVGZsVHJOVlp0ZXE3YS3SAY4CQVVfeXFMUGlEY2JmYVZoR05wT1kxT0dtbjJ0bXF3V3A2STM1eGxtMEtKR1hQcXRMM3lNdHVXM2Mzal9pWE1VNVlTR0VSa0RfV0RFZkt3REozTk9vZmp6Mm1wVmhydklyMTI3RlV6OUNIbVRrZnBlM1RwUUZQazd2TFc2UGV6TTJ6SVVxeFpTbGI3NHpGNGRwV0cxbFFCR0lWN25DR0dfNTNpM1kxUk5iZkxnNTZ5c1lrclFoSFd0YmRIRk5jUWtnTGk1SGNpaVFMdzJVNFRpSVB1aXl2RE82NzFhYzZpVUV2SmFsQ3c1ODhua0RsMjNCMDlXc3pQbjRsQUFWblREeGV1dU1JYXRXS096OTV3?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary": "RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?&nbsp;&nbsp;The Economic Times"
     }
   ]
 }
