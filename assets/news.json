@@ -1,14 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T06:16:27.922536Z",
+  "generated_at_utc": "2027-01-01T19:40:47.245366Z",
   "items": [
-    {
-      "category": "pest",
-      "title": "An Integrated Pest Management Strategic Plan for Sweet Cherries in Oregon and Washington",
-      "source": "OSU Extension Service",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbG9TOWNURmt4akdKZ00yd1NxQ0ttQVhCZGo1WU41QWNsS3Nyd3kxN0hYamt6dEt3Vmsycmpsc1RlNDVzQzVpWmVoWDlJRmRJUFFxR1lLMUJjQVlXTjJNU2ZoUWgwWUtBUlVSZjF5bEIyQ3N4ZW91RTdPUDA3dFBHTmFnd3Z6aFFIejZJNHJjZjZLMGliLUdzQmFJb2VCRlU5TGVlMjN3YU9fNDlYYy1MQ2Q2M3FqYkRhWG5HTm54WjBsUQ?oc=5",
-      "published": "Sat, 25 Apr 2026 21:08:47 GMT",
-      "summary": "An Integrated Pest Management Strategic Plan for Sweet Cherries in Oregon and Washington&nbsp;&nbsp;OSU Extension Service"
-    },
     {
       "category": "pest",
       "title": "Enhancing urban and suburban landscapes to protect pollinators",
@@ -16,6 +8,14 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEdoeWJoWUNuc2pkRUpQQmlfcUJOaTRuSVlYandDdzAzYXNRQ2VxWWJnQWxoZEloUF9oS09aMmVvTGxpLVkyZHdHb096NloxTWlKN2FzNWZuNUtoMDRYWVlQazFhcHdJbE5LTUxjWEpna3VHRTI1SGw0T2kzbFc3Z01fUEU5NzdLTHpQTE5qMEpSQ1YtM1k1ZlVsYzRoNy04SDZhOW5LOWs?oc=5",
       "published": "Thu, 24 Jul 2025 22:42:44 GMT",
       "summary": "Enhancing urban and suburban landscapes to protect pollinators&nbsp;&nbsp;OSU Extension Service"
+    },
+    {
+      "category": "pest",
+      "title": "An Integrated Pest Management Strategic Plan for Sweet Cherries in Oregon and Washington",
+      "source": "OSU Extension Service",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbG9TOWNURmt4akdKZ00yd1NxQ0ttQVhCZGo1WU41QWNsS3Nyd3kxN0hYamt6dEt3Vmsycmpsc1RlNDVzQzVpWmVoWDlJRmRJUFFxR1lLMUJjQVlXTjJNU2ZoUWgwWUtBUlVSZjF5bEIyQ3N4ZW91RTdPUDA3dFBHTmFnd3Z6aFFIejZJNHJjZjZLMGliLUdzQmFJb2VCRlU5TGVlMjN3YU9fNDlYYy1MQ2Q2M3FqYkRhWG5HTm54WjBsUQ?oc=5",
+      "published": "Sat, 25 Apr 2026 21:08:47 GMT",
+      "summary": "An Integrated Pest Management Strategic Plan for Sweet Cherries in Oregon and Washington&nbsp;&nbsp;OSU Extension Service"
     },
     {
       "category": "govt",
@@ -27,11 +27,19 @@
     },
     {
       "category": "govt",
+      "title": "Empowering Farmers for Sustainable and Inclusive Agriculture",
+      "source": "Drishti IAS",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDZlSjBMU2RpQ29MYmpMMU50RHJVRXIweUVXTDVZU3pRUXhHTHBNX2ZCTV85YVFYRXhMUXF2dlBqSDlBa3lkRHZOSTNsYUx1NU14R0RJb0Z4blp3TzRuRGlXOUtXd2k5Y2xUaG1Bb2c3Y2FtVlpTYnBNS2JSWlluM052R1lwUHpnSnk5clFEdnE4aE1iZXBJT3dkYjgxQVJMVlJNbzJYd0hzUnQ4SDdrXzYyaGx5YUpBQzRvLUVB?oc=5",
+      "published": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "summary": "Empowering Farmers for Sustainable and Inclusive Agriculture&nbsp;&nbsp;Drishti IAS"
+    },
+    {
+      "category": "govt",
       "title": "PIB Backgrounder",
-      "source": "Press Information Bureau",
+      "source": "www.pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05rMk54cWF6X2hGYzVMblVNSmNMY09CZnJHZEJlTE9pVjRQci15dm1aV2plT2ViSXN3QTBURkF2SzhYYnU4OHBpWmZFcXZwcXhKSEM5ZDFpUk9iOGVnbkx6cC1GMENldkxNSUhlRE54dnkzYVlsSkhQblJyQ3ltYXNQM2cxOVJvcFE?oc=5",
       "published": "Mon, 23 Mar 2026 07:00:00 GMT",
-      "summary": "PIB Backgrounder&nbsp;&nbsp;Press Information Bureau"
+      "summary": "PIB Backgrounder&nbsp;&nbsp;www.pib.gov.in"
     },
     {
       "category": "govt",
@@ -40,6 +48,14 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckw2SGpBS1V4b01za0poVzZheEZmRENDQVEyejFSbDloV3E4eERhNjNiSW9YaGNSTi1uaEprZmxEc2Z3QnZRbm54cDc5YjQ2S050THJrLS1PZ1RkaFRkMlBOSnpQd0VodFpETjNTR2pUUnRMaXZmaWw4Nkc2bTZLVkVFTjhhTnM3a0ZTenBuZ1VrMVFHaVJHbVlOUERRTFA5YnotTDl0UlgyQlpuU1lQRnlTRlRiN2FneGc?oc=5",
       "published": "Wed, 04 Feb 2026 08:00:00 GMT",
       "summary": "Rebuilding India’s Agriculture for Resilience and Growth&nbsp;&nbsp;Drishti IAS"
+    },
+    {
+      "category": "govt",
+      "title": "Govt sanctions modified High Density Plantation Scheme",
+      "source": "Greater Kashmir",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVRzR1lYZVhJM0lpS1p1OVdCQ2hMOVBNWUZKX3RjSmJiV1cxRkE1TUt1clhZb0xtdVZISVR6anF2dkdXWVFTOFgtYXJCYU9BOC1LUzMwek5WMmJpVFdKc1dMbUVLc08ybWppblp6R2U5blNNOGNoMlliSjA3aVZkNnlEVU1BeE1QZnR5cnBrRnBBTm9SdGZvWnlTa9IBnwFBVV95cUxQVjUweWh6MnJ3akhvQnhhRGQ0LXpDZW9yczNkaFVHYVkzRlJpQVczWFdsQ1B1a3loc0NJWWk3R0UzZFRodnc2ZFVua3I3R0NwbkZmcnBzblBIa1pqM0hXcTVBaEF6dFZhbTdtSzdTSkVsSVNTU281VTV6aFdWSkVSUzlEcUNTYmkyNk5KTldRaVhKcUtlbTJ4dnhac3MwVUE?oc=5",
+      "published": "Mon, 22 Mar 2021 07:00:00 GMT",
+      "summary": "Govt sanctions modified High Density Plantation Scheme&nbsp;&nbsp;Greater Kashmir"
     },
     {
       "category": "weather",
@@ -51,14 +67,6 @@
     },
     {
       "category": "weather",
-      "title": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar",
-      "source": "Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEk2Q3NqTU9ET1plVVVLdHN6MGZCTk1FX21UdlNRcWxEZG1MeWl0YXpLbmhZWF9KMGhva3YyWWNRcHoybDd0WXNRUGpMT2Vud21KOFVmZHpyNUYtdE9kaGRKY2lZblZqT2cyVmdsOUpKSlFuUE9QX1VudmFSeTlGbE1aN2lBTDlpMkltUHRtQTkwTWRkMXo3eHhyYW1VUnJ6V0o5MmZVbE5GVm1o0gGyAUFVX3lxTFBFeTZkb1d1ZFRfUTBBRzdwSlpJdTNPRGNaSkt6eDE4a3Z1a0tkaE9hbkxxVlVWRWtuZ3N1YXNWT3VfLUpQbW93YjQ1WVp1M1pHR3RXbU43TFBhZ05ST285d2xYU3ROUmNOX3FKU01mbjloc0xwalRVWUh2Y1NuTldCc0thNEJGckFnMTBpX1ZoaGV2LUJvWHBiSkZzUGRDTVdNUnp3cVNyZkItejFZSnh2dXc?oc=5",
-      "published": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "summary": "Weather Alert: Rain, Snowfall and Dense Fog to Hit India; IMD Issues Warning for Delhi, UP and Bihar&nbsp;&nbsp;Dynamite News"
-    },
-    {
-      "category": "weather",
       "title": "Weather Today, December 28: IMD issues fog, rain and snowfall alerts across Delhi-NCR, UP, Bihar, Rajastha",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNU1V1V2hsWVd6eWNpLTBMaDBMSEppNjRpX3RjS0JNdjVNc2h2NUpLei00bVprOTltbjkxc2N0ZWE0LVpLY3FrT2xqN1VaaDZGeFprbW40dlVRcVJQakREMnQ5cXhIcnFRaGZnejNLdVNqSHE3TElMNk9NQ0pzVzY5UjFVZEZLbklnVFlvdkl2YS1TUnNFdk5BZWhnbGYtLWtja1lsSTd2MHpzVWtkbF9IdzJqOUZUYVZvcHpWbFpkTzlHS2ZyLWw3ek5SYThVTE53NVZVZHJWRl92aXJfb0lfU1JkcVREclBkYl9hY1dQTlNKdTVuOXMwUVVXbGJEbVNDZnRRRXRwbXBZQlRkZ291RE0yWmJaMlllQUk2Z1AzNzBVXzdFLUJ4M2dPSnE0ZVg2MkxoY3NzUE1FNDTSAcACQVVfeXFMTWZ2akFEOHVFUkxlUUlzQ0VRUnBGbmVFa19aeE9tcjEwMDlfRTdGamFQdDZRYkdmVkZ0dzNNbjJYaFRoSXZWZ2F1dGtKVGVoX1k3QkpkNDY4TzJhcVo3OGJ4X0tZaFpQandjRXJwYWVJVUktdXJER2d5QkhUNkRkUVZSclQ3RTFQMkVjY0V0TlMxR1RRQV8tMmZvRkJJUzFvdEVNUmlZRlpzZV9UZl95MEp2cU56M29sOE10MThnc0JEVGgzdm9kMHVRaXNGTnZPU0o0RXhEUllhU1hmTVlGUG5aeWZEaFVYRXI4WkJSUm5OTWJ6OTNIMElmeXkybHBzcjlyUnNQMVNjaTNncV9SbUxKSmVCNFFVWmpBVVZQZ0hkbXFOTlg4RTJDSlhsTGg2TXdtaVlqTWFCRnVLeFJFcEs?oc=5",
@@ -67,11 +75,11 @@
     },
     {
       "category": "weather",
-      "title": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast",
+      "title": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
       "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNem1QdUNwS2hRYWVVMExNTm1QdGZya2FXaDFORFhQX1FaSDN5ZjlDeTQ0dXhmaXdyLXN1WmIydDUzbExDZEJ3NXI2NkxNWkFka1Y1VzZ5TE8zYk9xYjVpNzhic00xbUluNG1vX2hpclgyZVc0eUtxRVZJYm9jMktfUTk2NHl3dXRUOHh4Qkl3cThnZjVRSUZ0dUEzdmlpeXRrVXFiQU9vTTlnQkRENlB5b0JVUzU2WHllVW5JZU5GdE91aEMzWU9GM19wSXBLREFkZUw4TUVQdFNFSW9rRjRhUFYycWRfWnJveTl6c2NHbEdJV24zYmlUX1pPYmFyTndNVkxSczVn0gGLAkFVX3lxTE0yQ2ZhTVROYWN3TkZqR3N1TzgwNlkyUktqLUVsTmdDR3ZYczJ5TFpnTjR1OTV3OUJvNHk4QUV6cnNGMTVkeUE3OXZRc2N0VG4yeXhGS2RieUFNblkyRFZEWHNzS2dzTXFjejhTb1VURmFBNURZaFg1aml0NkJVcXF2cDhnSEhha0xRUUhpX3lRWUJjendOeVBybEpDdGRFbVdvZ08wd1hsYUZyUWQ3QjlpV0t2VXlZYWVFcHE4VHJBVWgzT0RENllzY1V2TVl3dXZtR1dsQnozenl1RTVrMDF6ZHdTSzZubUZiaE5Eb0ZFUWo5RWwyYWNOcG5KM24zNk0zMmJydEFhTUxKdw?oc=5",
-      "published": "Fri, 25 Dec 2026 14:41:42 GMT",
-      "summary": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast&nbsp;&nbsp;The Economic Times"
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckNldWZCNF9Ed2UwUWd3c21OdkNIVkNfSFZWTHRUY3FTOUdKZ1Q5VGpqMFExdWVXb0xtTGhPTWtKUTdGa3RFclFqemRMUG1pMVhnM2luNTNBeUZ0aFA2QUNrVWY1R2phV0duQXc1SFZkS1d6OXBueXlISE16bkMwUUhzV29qRjBPTkhxcFROZUwzMFRMLW5pcmw0NGh6UUJ4aXNLTG9WeVZVdlRnaXh4cXRUUXBZRk9uOUpTLTNzbExYd1pzWWx1Yl9qajlzdkhLbmlFY1pEVllIVWFyTHhzM3ZLejhKcFdvdmxFSzk2RHNZLTJRb3JWQjZGUWI1ckJQRVg0TkhkdXFaZ2J4Yllz0gGUAkFVX3lxTFBmc1V1bE1Oa2NRUUdiRkFwUkxhODY4N1VJcVhtR216OUJaSzNzMTNrVEpTdlRtT0Zsc0c1UU5fd1ZGZkJ0aFNHUU1KNFFvUWdWMVlxRm85NEVFcDJLWmo2RmZvQlNzdEVwc3lLSDZtZndsOUxOVHNTRU1iN0dpMDQtd1lYQjRjTzVaTnh0TmtOYkkteFVHWW1tbkJfd1BiVDJOUjUtUDVVX3VacmdRZWlhUTFSYnRReXpQYjcyZkxnNEItNldkZHhFVHVsMENZT3piVEFzd3JTM2JhMnVvT2t2WjVEaUxmVFcwSHdtSEViVGJmbEZUVjJVNW1SeHVmeFNVNl9wdWZjWk5kVm9VUTNabl8wSw?oc=5",
+      "published": "Thu, 24 Dec 2026 16:00:28 GMT",
+      "summary": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast&nbsp;&nbsp;The Economic Times"
     },
     {
       "category": "weather",
@@ -83,11 +91,11 @@
     },
     {
       "category": "weather",
-      "title": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
+      "title": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast",
       "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckNldWZCNF9Ed2UwUWd3c21OdkNIVkNfSFZWTHRUY3FTOUdKZ1Q5VGpqMFExdWVXb0xtTGhPTWtKUTdGa3RFclFqemRMUG1pMVhnM2luNTNBeUZ0aFA2QUNrVWY1R2phV0duQXc1SFZkS1d6OXBueXlISE16bkMwUUhzV29qRjBPTkhxcFROZUwzMFRMLW5pcmw0NGh6UUJ4aXNLTG9WeVZVdlRnaXh4cXRUUXBZRk9uOUpTLTNzbExYd1pzWWx1Yl9qajlzdkhLbmlFY1pEVllIVWFyTHhzM3ZLejhKcFdvdmxFSzk2RHNZLTJRb3JWQjZGUWI1ckJQRVg0TkhkdXFaZ2J4Yllz0gGUAkFVX3lxTFBmc1V1bE1Oa2NRUUdiRkFwUkxhODY4N1VJcVhtR216OUJaSzNzMTNrVEpTdlRtT0Zsc0c1UU5fd1ZGZkJ0aFNHUU1KNFFvUWdWMVlxRm85NEVFcDJLWmo2RmZvQlNzdEVwc3lLSDZtZndsOUxOVHNTRU1iN0dpMDQtd1lYQjRjTzVaTnh0TmtOYkkteFVHWW1tbkJfd1BiVDJOUjUtUDVVX3VacmdRZWlhUTFSYnRReXpQYjcyZkxnNEItNldkZHhFVHVsMENZT3piVEFzd3JTM2JhMnVvT2t2WjVEaUxmVFcwSHdtSEViVGJmbEZUVjJVNW1SeHVmeFNVNl9wdWZjWk5kVm9VUTNabl8wSw?oc=5",
-      "published": "Thu, 24 Dec 2026 16:00:28 GMT",
-      "summary": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast&nbsp;&nbsp;The Economic Times"
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNem1QdUNwS2hRYWVVMExNTm1QdGZya2FXaDFORFhQX1FaSDN5ZjlDeTQ0dXhmaXdyLXN1WmIydDUzbExDZEJ3NXI2NkxNWkFka1Y1VzZ5TE8zYk9xYjVpNzhic00xbUluNG1vX2hpclgyZVc0eUtxRVZJYm9jMktfUTk2NHl3dXRUOHh4Qkl3cThnZjVRSUZ0dUEzdmlpeXRrVXFiQU9vTTlnQkRENlB5b0JVUzU2WHllVW5JZU5GdE91aEMzWU9GM19wSXBLREFkZUw4TUVQdFNFSW9rRjRhUFYycWRfWnJveTl6c2NHbEdJV24zYmlUX1pPYmFyTndNVkxSczVn0gGLAkFVX3lxTE0yQ2ZhTVROYWN3TkZqR3N1TzgwNlkyUktqLUVsTmdDR3ZYczJ5TFpnTjR1OTV3OUJvNHk4QUV6cnNGMTVkeUE3OXZRc2N0VG4yeXhGS2RieUFNblkyRFZEWHNzS2dzTXFjejhTb1VURmFBNURZaFg1aml0NkJVcXF2cDhnSEhha0xRUUhpX3lRWUJjendOeVBybEpDdGRFbVdvZ08wd1hsYUZyUWQ3QjlpV0t2VXlZYWVFcHE4VHJBVWgzT0RENllzY1V2TVl3dXZtR1dsQnozenl1RTVrMDF6ZHdTSzZubUZiaE5Eb0ZFUWo5RWwyYWNOcG5KM24zNk0zMmJydEFhTUxKdw?oc=5",
+      "published": "Fri, 25 Dec 2026 14:41:42 GMT",
+      "summary": "Weather tomorrow December 26: IMD warns of heavy rain, snowfall, hailstorms; check state-wise forecast&nbsp;&nbsp;The Economic Times"
     },
     {
       "category": "weather",
@@ -136,6 +144,14 @@
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3JXalJFLWdOS3gyOG5WSkhiNFdqZFRwRDBVbXE4ZVNWWXlpMDEyLUNlcWFRUGJmdUlVdGhkT3F2VU5nSzU1ZGROcjBNYXN0MlNIWFpVX1hCcW1sNUdRVEtMUHlWaVFFWjZkOGRYcVZqTno0eGVuMGg2Y0toMVdHZGMwaEVqdWNTREZ5RnlFbGdRb3dScWd0OUlVVlpyU1RyRU5Kc1lfNkZHeGFFWEdqNHdvTnNaZHdjLWtlSTBFOTFlazZyS2JvZFBRU2tBeUttQmZJdXpBVXFtcmF50gHiAUFVX3lxTE9RRENEMU5QMUhVZlZKd0R3bHZMSWpvaFhKM3gyTkMwc1ZXMkQycXdMRGFwWHhJMFZ2Y1EwUDNndFVrOVQwM0lMTFZGZjdIM283VWtxTXo4TjJlN0hadzZJREl2ZWZxNjQxUTR0dVo5SldFQV9oYTVvVS1Ma1kxX2UybmctT3YxTm1FaDUxZk5mV21RYjZRUGZEU25ZN3RxZFc1S094dVZtRVNUUUwtN3FPM3QxeTZ2elhReE1nOGhUcnc2QlpTcGZ1N3dYOVp2T0p0dGx0SWlxSTd4X2h6a2FPd1E?oc=5",
       "published": "Fri, 12 Apr 2024 07:00:00 GMT",
       "summary": "Weather update today: Orange alert for heavy snowfall issued in THESE states. Check IMD forecast&nbsp;&nbsp;Livemint"
+    },
+    {
+      "category": "weather",
+      "title": "Rain, Hailstorm Weather Alert: Check what IMD has predicted for Delhi, Himachal, Uttarakhand, Punjab, Hary",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTzFTN0FzVm1OMlhuSkRyeU8yajZkRWhRU0ZEdkYzLU5JUF9kUFFhbGRqcGFLOWlfNHY4c19ORjdXWDctUHJZbXNIRjNTMmxreGktQXhMdXVfdy00NHA0OXc3S3djOGpTTGpvZGVWc1o2bjJfazBjczU1eFB6RTdxcFIweF8zeGpWd3RYT3lQTzVEem1PSnFOQWMxWlBkYzdrRnN6YnZ6UGZnd1FlVnJKU1h3U29Rc0lsZmNFSFBaQ0hXSU5HbkxBWEh2WkV2X1JpZGpMN3E4X1VvZkRMZ1FFT3l0Yzd6QWgxR1Bjb3ItVjlyQWZfdDF5WmozWnlmZUtHZ2Vhenh1eURpRzVYRzVva0hyb2htNjhPUmZUUk1MbER5aW1WVkRkWnRR0gGvAkFVX3lxTE9zR0FEQlRQNGFRZF9sTkZkZU5MS3JBemVZVTI4V1dlR0ZyNGVLWE9DTFpWRkRlVWdsakJwUkNRX3VBZGZPZjhRRWF2ZGYwUVc0a0txaFAtWGJJQ1RvX2pSU0hQQ1dZMHktS1VmQmxjQ1pjVXBqbTRiS0p3UlV4T280TkV2eWRVRGVVZ01PWkZ2SjgyaUgyelhVTWRobElZOWJVX3B4Z3hEX3NlbW55TThZbFZuYlJnM1ZYd3NacUVhekEwVWVqV0prbHZfVkdNYmlkcnhrb29KRjd5bnJId1F1dXV5QzA1YkQ4aE1FUUZvaUFpc0lDMFl2Mml3RGtCQVQwZW1QTzZPRzAxTE1iVUswMElEZGVpcmlRN0Y1MHF0dTBXTHhtenlXd1BGQzA1WQ?oc=5",
+      "published": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "summary": "Rain, Hailstorm Weather Alert: Check what IMD has predicted for Delhi, Himachal, Uttarakhand, Punjab, Hary&nbsp;&nbsp;The Economic Times"
     },
     {
       "category": "politics",
@@ -195,6 +211,14 @@
     },
     {
       "category": "politics",
+      "title": "Inder Kumar Gujral | Biography, Education, Party, & Date of Birth",
+      "source": "Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wTVlWRU15RjN2Q0pPS0ZETVpiY2czcVhIT0JRNTV5T0l2VFpfbXBoRFdMQkdKYjI2dTJ6WjlVWUdHTkplZWdLMVktajNNdHNDbURZNktmYy1PenB5WEd2dHVKeS0tUQ?oc=5",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "Inder Kumar Gujral | Biography, Education, Party, & Date of Birth&nbsp;&nbsp;Britannica"
+    },
+    {
+      "category": "politics",
       "title": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93N0NWRldoMEhNaXhNWW56aWtQUm5OdWRveUViVjJqdXZQMHEzQ3U3UWRGV0NldUtzRFV5S3JLd0FYR3A5VnBndzM2a2RLTlZoS0tEVE5UQlZfd0k?oc=5",
@@ -211,6 +235,14 @@
     },
     {
       "category": "politics",
+      "title": "Women's Reservation, Delimitation and the Future of Representation",
+      "source": "The Leaflet",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmJ4TkJMdGU0NTUyWjJad045b3pxSkJnYWNsdzVwNllTOGtFSGp6Yzl1S2QtUDdyYWhBVG4zT1U1Ukl1c3IteGFxTGpHaGx6MGdBeHRubUZRdExSekFKVkVPeTdKSzlhZjRzTU1yUFFJVl9MazdRLUcySTZYdzhoR2E0TUxkUVBaVTY2LWVWWVRJLWdmRkkzY3BDazU1UVlfdWRySmI1cldhZEdZ?oc=5",
+      "published": "Sat, 11 Jul 2026 07:00:00 GMT",
+      "summary": "Women's Reservation, Delimitation and the Future of Representation&nbsp;&nbsp;The Leaflet"
+    },
+    {
+      "category": "politics",
       "title": "After Modi: Political Leadership and the Future of Indian Foreign Policy",
       "source": "The National Bureau of Asian Research (NBR)",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMVlZSW1weEttZ3FvbTc0SW5uQ3NPVlotVnNMYTZfWTIxbzFqR1BycC03MnN5c25uamdneEZFNGVzb0RWWElkYWFBWHRuczNoZW1ocW9qVE9WajlMbDNFNTdtcEx0V3U0OU10c1ZEU1NwZVhJZi1tSklmczNjVHFHNktXcElXMmxCaDZ5UE9Hc1VfVThYbFFPa1VlS2xBcGh3eUszR2hTWQ?oc=5",
@@ -218,28 +250,12 @@
       "summary": "After Modi: Political Leadership and the Future of Indian Foreign Policy&nbsp;&nbsp;The National Bureau of Asian Research (NBR)"
     },
     {
-      "category": "politics",
-      "title": "INDIA Bloc: Flag issues like theft of elections and SIR, resolve to strengthen coordination",
-      "source": "inc.in",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3dzNEFnU3k3ZlJodWl4bnp4RXQ0Rkp0ZVdtLUNRTVpiZ2dHSTd1MWVlTktINTEwd3BNYUIzaHFiaDZrR1J6RmNSTml3c3dCcEZ2dFAzQWFSdXBZbkg5RkJiYnAxVVlmTkEyakNLYXkyMWYzaHZmWllsc3RJb2VOakRic2lCV000bVZXTkVOTml0QVB3WVJQSGVjVnltS0hMOGdveXBOV2t5RGVOb0RRdTBZXzBOb2p0Ym04M2hFb1pfTWNHaGV4RHRn?oc=5",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "summary": "INDIA Bloc: Flag issues like theft of elections and SIR, resolve to strengthen coordination&nbsp;&nbsp;inc.in"
-    },
-    {
-      "category": "politics",
-      "title": "The States in Parliament",
-      "source": "Vidhi Centre for Legal Policy",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nQlJIWWNsNmd5YWRUS2M2U3B6eTVQVjg3cFVBc0dQUW9vU1RDaW9IczdBRVE1S2ZnQzc1TlFwTGo1NUY2eExZWTA4bHR1OE13U2JNQUV1WEREckQyaFRuazFiS21icE12RU4tMlB3cw?oc=5",
-      "published": "Wed, 04 Sep 2024 07:00:00 GMT",
-      "summary": "The States in Parliament&nbsp;&nbsp;Vidhi Centre for Legal Policy"
-    },
-    {
       "category": "economy",
       "title": "Annual Report",
-      "source": "Reserve Bank of India (RBI)",
+      "source": "Reserve Bank of India",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZnd6TUNkRy1vRXRLTkxhSnpYUnJhRUk2VkdWNmxlQkI1eTdWOE5KaUJ5ODBpbVR4QUFUaGhYcWJLel9aMGktYmhOUUp4dHNDVnpVXzRndVdlbVRmMGhMUjlWR2k4WmJlQ28yY0s4cTVMMWVQ?oc=5",
       "published": "Fri, 29 May 2026 07:00:00 GMT",
-      "summary": "Annual Report&nbsp;&nbsp;Reserve Bank of India (RBI)"
+      "summary": "Annual Report&nbsp;&nbsp;Reserve Bank of India"
     },
     {
       "category": "economy",
@@ -259,19 +275,19 @@
     },
     {
       "category": "economy",
-      "title": "Economic Survey 2025-26",
-      "source": "www.pib.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RNS1udk00TUloVkRKRlNleUthQWUzRXpUdHRwdUhlcVc0YmRGSTd3eHNucUFYdnNEaXRRZjY3NjlOUzc0OFlNRzFscHpSamZQVlFlUXkxclhfVzVETC1oc1ZVVjB3MF9xVjdpb2RvU0ZKYm5pd3JmUkxn?oc=5",
-      "published": "Fri, 30 Jan 2026 08:00:00 GMT",
-      "summary": "Economic Survey 2025-26&nbsp;&nbsp;www.pib.gov.in"
-    },
-    {
-      "category": "economy",
       "title": "RBI Monetary Policy and Its Impact on the Indian Stock Market",
       "source": "Equitypandit",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmU3VzF2bGhiS09fakJzUDdSQlRidHJJTjBJV3ZBdG9FbUt0TnJBZmZaT0cxQWNKVUNsOG9LRmNCLUJEYjVaZ2xINC0yZXhlVDRScy1ib0xiejZPZVRxTnRwb0YzbGJ4czhRclkzVVVoTlpWTHo4SEI3WHVLd1pZUjY4QmR3dVhYVnNnckl0MEI3aHhZRUE?oc=5",
       "published": "Wed, 19 Aug 2026 07:00:00 GMT",
       "summary": "RBI Monetary Policy and Its Impact on the Indian Stock Market&nbsp;&nbsp;Equitypandit"
+    },
+    {
+      "category": "economy",
+      "title": "Economic Survey 2025-26",
+      "source": "www.pib.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RNS1udk00TUloVkRKRlNleUthQWUzRXpUdHRwdUhlcVc0YmRGSTd3eHNucUFYdnNEaXRRZjY3NjlOUzc0OFlNRzFscHpSamZQVlFlUXkxclhfVzVETC1oc1ZVVjB3MF9xVjdpb2RvU0ZKYm5pd3JmUkxn?oc=5",
+      "published": "Fri, 30 Jan 2026 08:00:00 GMT",
+      "summary": "Economic Survey 2025-26&nbsp;&nbsp;www.pib.gov.in"
     },
     {
       "category": "economy",
@@ -315,19 +331,19 @@
     },
     {
       "category": "economy",
+      "title": "RBI Policy Update August 2026: Repo Rate Unchanged at 5.25%, FY27 GDP Growth Raised to 6.7%, Inflation Forecast Cut",
+      "source": "India Infoline",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdUlpZERrZGItVFh2OVgtMzN4MjUtRlR4SjhTdTBYQXRyMWNYRHpuNFo1MmRnMUV4aENrd1B4WkFxbG9tWmMtSXc5ek9lU01zWUJmbWp3WlpSYWZ0di0tbmpicGM2aU1fdUJQSk03eXE0UDM1azVScEVncU95LW85N0xoajJiY3N4dF9OWlROMUFfTUZoVjFwcWw5UHRNT0lPSE01aDFSZXZwcUNvZlFtNVZTZzV3OS12Zk9teVRyMFFSdEtmOWRTNTRuRlAzdGZjSUxzUUM2VXNQM3JoN1lIQ3FfY01hSGFM?oc=5",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "summary": "RBI Policy Update August 2026: Repo Rate Unchanged at 5.25%, FY27 GDP Growth Raised to 6.7%, Inflation Forecast Cut&nbsp;&nbsp;India Infoline"
+    },
+    {
+      "category": "economy",
       "title": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaVFLUkdtc2Nrb0lMNmdDQjFQbEhBRDU1V3BBbE5fdzJhNHktRkxCdWtFeGpJYklSY1p3YklZbmdZSWt4ZGVLTlRaY0tOMU9nS3ZqbzZLV1paeFRfdkYtZVhTMXFMcUVqUks3QzMtaXotUElaY1pQRjUtRU0ySURNV3VVOS1KazFOUXViZFpLeklGeGRENzd0QkoxVGVmTGpzRnB4ODI4TU1GZlJxR3paN0k3aEFRcm0tWHhlU3l6SmNrVlNMa2pPLW9LYldWNDdSQjVWZVBBYnJLaTBET241TkhMemE5ZW5JV29MbHM2R1pHcFQ2Y3h2RUF0akZKOTFKbHBNdGNwTUVhQ3JxUHg00gGUAkFVX3lxTFBJLXBqaWI3cmNSejVtNzJCN3gzN2gyR0ZkMkc1YlBfLUUwNk1rWjdPVkczVUtGRzZXaWRReU5tbDVPcXctYm5jQUNmMVlRQjVOd2M2ODdVemkxMEpuMC1scWQ0MlA0RXpfbkxmd1FUNEdnR0lNUVFVRVNUTjlMSWp3ZWRhbEZwMk54RVJhakhDNFJtOGNISUVtcE1xY2VYU3g4UzdLdUhVdERGaUFJdzlRTVFxSk01UVFsTDcycEg5R0tzRWVJUTFVMnpJVEVVZm10VGhJVEltVF8tajFGUFRVTk82cVpzSEx2c2V2alQxZXV6Z1VLRDRhYmZNcjRSZ2Z0NnU2V2Rxam10aXgzakNJZ0tSeg?oc=5",
       "published": "Fri, 04 Dec 2026 08:00:00 GMT",
       "summary": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red&nbsp;&nbsp;The Economic Times"
-    },
-    {
-      "category": "economy",
-      "title": "RBI Bulletin",
-      "source": "Reserve Bank of India",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcnh3dk5fRXRqVzdtd0tsZmJRaTY0bllrOEc4N2lPYjlPLXVTSlZxdDYzV1g1QUNhOUE5NjRTZlNueHRMR0VfUkJ1Y0ZnTXFLZ1pDTm9xeS02ZFdULTByNEROMHRkRkk?oc=5",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "RBI Bulletin&nbsp;&nbsp;Reserve Bank of India"
     }
   ]
 }
